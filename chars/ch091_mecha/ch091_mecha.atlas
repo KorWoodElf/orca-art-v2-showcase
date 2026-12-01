@@ -87,14 +87,14 @@ eyewhite-l
 expr/o_sweat
   bounds: 2276,2790,50,72
 eyebrow-l
-  bounds: 2330,2790,120,70
+  bounds: 2330,2790,116,70
 mouth
-  bounds: 2454,2790,136,64
+  bounds: 2450,2790,136,64
 irides-r
-  bounds: 2594,2790,46,64
+  bounds: 2590,2790,46,64
 irides-l
-  bounds: 2644,2790,44,64
+  bounds: 2640,2790,44,64
 eyebrow-r
-  bounds: 2692,2790,120,62
+  bounds: 2688,2790,120,62
 nose
-  bounds: 2816,2790,32,48
+  bounds: 2812,2790,32,48

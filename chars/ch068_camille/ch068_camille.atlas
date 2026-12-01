@@ -78,31 +78,31 @@ ears-l
 earwear
   bounds: 1414,1588,346,152
 ears-r
-  bounds: 1764,1588,106,140
+  bounds: 1764,1588,104,140
 eyewear
-  bounds: 1874,1588,376,88
+  bounds: 1872,1588,376,88
 expr/blush_happy
-  bounds: 2254,1588,300,72
+  bounds: 2252,1588,300,72
 expr/blush_fluster
-  bounds: 2558,1588,300,72
+  bounds: 2556,1588,300,72
 expr/blush_charm
-  bounds: 2862,1588,300,72
+  bounds: 2860,1588,300,72
 expr/o_blush
-  bounds: 3166,1588,300,72
+  bounds: 3164,1588,300,72
 expr/o_sweat
-  bounds: 3470,1588,44,68
+  bounds: 3468,1588,44,68
 nose
-  bounds: 3518,1588,24,64
+  bounds: 3516,1588,24,64
 eyebrow-l
-  bounds: 3546,1588,138,62
+  bounds: 3544,1588,138,62
 eyebrow-r
-  bounds: 3688,1588,120,46
+  bounds: 3686,1588,116,46
 mouth
-  bounds: 3812,1588,100,44
+  bounds: 3806,1588,100,44
 irides-l
-  bounds: 3916,1588,48,44
+  bounds: 3910,1588,48,44
 irides-r
-  bounds: 3968,1588,44,44
+  bounds: 3962,1588,44,44
 eyelash-l
   bounds: 4,1766,108,40
 eyelash-r

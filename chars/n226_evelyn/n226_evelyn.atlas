@@ -27,7 +27,7 @@ headwear
 ears-r
   bounds: 1042,3152,124,170
 ears-l
-  bounds: 1170,3152,82,156
+  bounds: 1170,3152,82,168
 expr/m_smile
   bounds: 1256,3152,150,154
 expr/m_shout
@@ -80,23 +80,23 @@ expr/blush_charm
   bounds: 3700,3564,260,78
 expr/o_sweat
   bounds: 3964,3564,44,62
-eyebrow-l
-  bounds: 4,3720,124,52
 expr/o_blush
-  bounds: 132,3720,272,44
+  bounds: 4,3720,272,44
 eyelash-l
-  bounds: 408,3720,112,44
+  bounds: 280,3720,112,44
 irides-l
-  bounds: 524,3720,44,44
+  bounds: 396,3720,44,44
+eyebrow-l
+  bounds: 444,3720,114,42
 eyelash-r
-  bounds: 572,3720,104,42
+  bounds: 562,3720,104,42
 eyebrow-r
-  bounds: 680,3720,98,42
+  bounds: 670,3720,98,42
 irides-r
-  bounds: 782,3720,42,42
+  bounds: 772,3720,42,42
 eyewhite-r
-  bounds: 828,3720,88,36
+  bounds: 818,3720,88,36
 eyewhite-l
-  bounds: 920,3720,84,34
+  bounds: 910,3720,84,34
 mouth
-  bounds: 1008,3720,64,24
+  bounds: 998,3720,64,24
