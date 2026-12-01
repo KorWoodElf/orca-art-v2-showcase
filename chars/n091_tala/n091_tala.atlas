@@ -1,0 +1,104 @@
+atlas.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+pma: true
+repeat: none
+legwear
+  bounds: 4,4,788,1468
+handwear-l
+  bounds: 796,4,376,1386
+bottomwear
+  bounds: 1176,4,932,1192
+topwear
+  bounds: 2112,4,652,968
+back_hair
+  bounds: 2768,4,464,900
+handwear-r
+  bounds: 3236,4,648,802
+footwear
+  bounds: 4,1476,870,468
+front_hair
+  bounds: 878,1476,360,464
+objects
+  bounds: 1242,1476,362,448
+face
+  bounds: 1608,1476,352,418
+neck
+  bounds: 1964,1476,280,334
+ears-r
+  bounds: 2248,1476,90,176
+expr/lid_closed
+  bounds: 2342,1476,344,174
+expr/brow_happy
+  bounds: 2690,1476,344,174
+expr/brow_lash_happy
+  bounds: 3038,1476,344,174
+expr/brow_shout
+  bounds: 3386,1476,344,174
+expr/brow_lash_shout
+  bounds: 3734,1476,344,174
+expr/brow_pain
+  bounds: 4,1948,344,174
+expr/brow_lash_pain
+  bounds: 352,1948,344,174
+expr/brow_fluster
+  bounds: 700,1948,344,174
+expr/brow_lash_fluster
+  bounds: 1048,1948,344,174
+expr/brow_charm
+  bounds: 1396,1948,344,174
+expr/brow_lash_charm
+  bounds: 1744,1948,344,174
+expr/brow_sharp
+  bounds: 2092,1948,344,174
+expr/brow_lash_sharp
+  bounds: 2440,1948,344,174
+ears-l
+  bounds: 2788,1948,100,168
+expr/m_smile
+  bounds: 2892,1948,192,140
+expr/m_shout
+  bounds: 3088,1948,192,140
+expr/m_pain
+  bounds: 3284,1948,192,140
+expr/m_fluster
+  bounds: 3480,1948,192,140
+expr/m_charm
+  bounds: 3676,1948,192,140
+expr/m_talk
+  bounds: 3872,1948,192,140
+expr/m_closed
+  bounds: 4,2126,192,140
+eyewear
+  bounds: 200,2126,352,116
+expr/o_sweat
+  bounds: 556,2126,42,64
+eyebrow-l
+  bounds: 602,2126,128,56
+nose
+  bounds: 734,2126,20,56
+expr/blush_happy
+  bounds: 758,2126,268,52
+expr/blush_fluster
+  bounds: 1030,2126,268,52
+expr/blush_charm
+  bounds: 1302,2126,268,52
+expr/o_blush
+  bounds: 1574,2126,268,52
+eyebrow-r
+  bounds: 1846,2126,94,52
+irides-r
+  bounds: 1944,2126,36,48
+irides-l
+  bounds: 1984,2126,36,48
+eyelash-l
+  bounds: 2024,2126,90,40
+eyewhite-r
+  bounds: 2118,2126,80,40
+eyewhite-l
+  bounds: 2202,2126,72,40
+eyelash-r
+  bounds: 2278,2126,92,34
+mouth
+  bounds: 2374,2126,112,16

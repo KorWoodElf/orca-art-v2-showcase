@@ -1,0 +1,1288 @@
+{
+ "characters": [
+  {
+   "slug": "n001_hildegard",
+   "ko": "힐데가르트",
+   "desc": "군복 제복 · 모자",
+   "bones": 32,
+   "slots": 32,
+   "face_gain": "2.44×",
+   "base": "chars/n001_hildegard",
+   "thumb": "chars/n001_hildegard/media/closeup_setup.webp",
+   "gif": "chars/n001_hildegard/idle.gif",
+   "sheet": "chars/n001_hildegard/sheet.jpg",
+   "full_setup": "chars/n001_hildegard/media/setup.webp",
+   "vp_face": {
+    "x": -242.5,
+    "y": 1526.0,
+    "width": 482,
+    "height": 482
+   },
+   "vp_full": {
+    "x": -767.5,
+    "y": -40.0,
+    "width": 1536,
+    "height": 2048
+   },
+   "closeups": [
+    {
+     "id": "setup",
+     "label": "정면 기본",
+     "group": "기본",
+     "src": "chars/n001_hildegard/media/closeup_setup.webp"
+    },
+    {
+     "id": "idle_gaze",
+     "label": "대기 시선",
+     "group": "기본",
+     "src": "chars/n001_hildegard/media/closeup_idle_gaze.webp"
+    },
+    {
+     "id": "idle_blink",
+     "label": "깜빡임",
+     "group": "기본",
+     "src": "chars/n001_hildegard/media/closeup_idle_blink.webp"
+    },
+    {
+     "id": "talk_open",
+     "label": "말하기 입열기",
+     "group": "기본",
+     "src": "chars/n001_hildegard/media/closeup_talk_open.webp"
+    },
+    {
+     "id": "gaze_up",
+     "label": "시선: 상",
+     "group": "시선",
+     "src": "chars/n001_hildegard/media/closeup_gaze_up.webp"
+    },
+    {
+     "id": "gaze_down",
+     "label": "시선: 하",
+     "group": "시선",
+     "src": "chars/n001_hildegard/media/closeup_gaze_down.webp"
+    },
+    {
+     "id": "gaze_left",
+     "label": "시선: 좌",
+     "group": "시선",
+     "src": "chars/n001_hildegard/media/closeup_gaze_left.webp"
+    },
+    {
+     "id": "gaze_right",
+     "label": "시선: 우",
+     "group": "시선",
+     "src": "chars/n001_hildegard/media/closeup_gaze_right.webp"
+    },
+    {
+     "id": "yaw_left15",
+     "label": "좌 15°",
+     "group": "회전",
+     "src": "chars/n001_hildegard/media/closeup_yaw_left15.webp"
+    },
+    {
+     "id": "yaw_right15",
+     "label": "우 15°",
+     "group": "회전",
+     "src": "chars/n001_hildegard/media/closeup_yaw_right15.webp"
+    },
+    {
+     "id": "yaw_left20",
+     "label": "좌 20°",
+     "group": "회전",
+     "src": "chars/n001_hildegard/media/closeup_yaw_left20.webp"
+    },
+    {
+     "id": "yaw_right20",
+     "label": "우 20°",
+     "group": "회전",
+     "src": "chars/n001_hildegard/media/closeup_yaw_right20.webp"
+    },
+    {
+     "id": "pitch_up10",
+     "label": "상 10°",
+     "group": "회전",
+     "src": "chars/n001_hildegard/media/closeup_pitch_up10.webp"
+    },
+    {
+     "id": "pitch_down10",
+     "label": "하 10°",
+     "group": "회전",
+     "src": "chars/n001_hildegard/media/closeup_pitch_down10.webp"
+    },
+    {
+     "id": "expr_happy",
+     "label": "기쁨",
+     "group": "표정",
+     "src": "chars/n001_hildegard/media/closeup_expr_happy.webp"
+    },
+    {
+     "id": "expr_shout",
+     "label": "외침",
+     "group": "표정",
+     "src": "chars/n001_hildegard/media/closeup_expr_shout.webp"
+    },
+    {
+     "id": "expr_pain",
+     "label": "고통",
+     "group": "표정",
+     "src": "chars/n001_hildegard/media/closeup_expr_pain.webp"
+    },
+    {
+     "id": "expr_fluster",
+     "label": "당황",
+     "group": "표정",
+     "src": "chars/n001_hildegard/media/closeup_expr_fluster.webp"
+    },
+    {
+     "id": "expr_charm",
+     "label": "매혹",
+     "group": "표정",
+     "src": "chars/n001_hildegard/media/closeup_expr_charm.webp"
+    },
+    {
+     "id": "expr_sharp",
+     "label": "날카로움",
+     "group": "표정",
+     "src": "chars/n001_hildegard/media/closeup_expr_sharp.webp"
+    }
+   ]
+  },
+  {
+   "slug": "n226_evelyn",
+   "ko": "이블린",
+   "desc": "금장 티아라 · 사이드 뱅",
+   "bones": 32,
+   "slots": 32,
+   "face_gain": "2.48×",
+   "base": "chars/n226_evelyn",
+   "thumb": "chars/n226_evelyn/media/closeup_setup.webp",
+   "gif": "chars/n226_evelyn/idle.gif",
+   "sheet": "chars/n226_evelyn/sheet.jpg",
+   "full_setup": "chars/n226_evelyn/media/setup.webp",
+   "vp_face": {
+    "x": -188.0,
+    "y": 1651.0,
+    "width": 379,
+    "height": 379
+   },
+   "vp_full": {
+    "x": -769.0,
+    "y": -4.0,
+    "width": 1536,
+    "height": 2048
+   },
+   "closeups": [
+    {
+     "id": "setup",
+     "label": "정면 기본",
+     "group": "기본",
+     "src": "chars/n226_evelyn/media/closeup_setup.webp"
+    },
+    {
+     "id": "idle_gaze",
+     "label": "대기 시선",
+     "group": "기본",
+     "src": "chars/n226_evelyn/media/closeup_idle_gaze.webp"
+    },
+    {
+     "id": "idle_blink",
+     "label": "깜빡임",
+     "group": "기본",
+     "src": "chars/n226_evelyn/media/closeup_idle_blink.webp"
+    },
+    {
+     "id": "talk_open",
+     "label": "말하기 입열기",
+     "group": "기본",
+     "src": "chars/n226_evelyn/media/closeup_talk_open.webp"
+    },
+    {
+     "id": "gaze_up",
+     "label": "시선: 상",
+     "group": "시선",
+     "src": "chars/n226_evelyn/media/closeup_gaze_up.webp"
+    },
+    {
+     "id": "gaze_down",
+     "label": "시선: 하",
+     "group": "시선",
+     "src": "chars/n226_evelyn/media/closeup_gaze_down.webp"
+    },
+    {
+     "id": "gaze_left",
+     "label": "시선: 좌",
+     "group": "시선",
+     "src": "chars/n226_evelyn/media/closeup_gaze_left.webp"
+    },
+    {
+     "id": "gaze_right",
+     "label": "시선: 우",
+     "group": "시선",
+     "src": "chars/n226_evelyn/media/closeup_gaze_right.webp"
+    },
+    {
+     "id": "yaw_left15",
+     "label": "좌 15°",
+     "group": "회전",
+     "src": "chars/n226_evelyn/media/closeup_yaw_left15.webp"
+    },
+    {
+     "id": "yaw_right15",
+     "label": "우 15°",
+     "group": "회전",
+     "src": "chars/n226_evelyn/media/closeup_yaw_right15.webp"
+    },
+    {
+     "id": "yaw_left20",
+     "label": "좌 20°",
+     "group": "회전",
+     "src": "chars/n226_evelyn/media/closeup_yaw_left20.webp"
+    },
+    {
+     "id": "yaw_right20",
+     "label": "우 20°",
+     "group": "회전",
+     "src": "chars/n226_evelyn/media/closeup_yaw_right20.webp"
+    },
+    {
+     "id": "pitch_up10",
+     "label": "상 10°",
+     "group": "회전",
+     "src": "chars/n226_evelyn/media/closeup_pitch_up10.webp"
+    },
+    {
+     "id": "pitch_down10",
+     "label": "하 10°",
+     "group": "회전",
+     "src": "chars/n226_evelyn/media/closeup_pitch_down10.webp"
+    },
+    {
+     "id": "expr_happy",
+     "label": "기쁨",
+     "group": "표정",
+     "src": "chars/n226_evelyn/media/closeup_expr_happy.webp"
+    },
+    {
+     "id": "expr_shout",
+     "label": "외침",
+     "group": "표정",
+     "src": "chars/n226_evelyn/media/closeup_expr_shout.webp"
+    },
+    {
+     "id": "expr_pain",
+     "label": "고통",
+     "group": "표정",
+     "src": "chars/n226_evelyn/media/closeup_expr_pain.webp"
+    },
+    {
+     "id": "expr_fluster",
+     "label": "당황",
+     "group": "표정",
+     "src": "chars/n226_evelyn/media/closeup_expr_fluster.webp"
+    },
+    {
+     "id": "expr_charm",
+     "label": "매혹",
+     "group": "표정",
+     "src": "chars/n226_evelyn/media/closeup_expr_charm.webp"
+    },
+    {
+     "id": "expr_sharp",
+     "label": "날카로움",
+     "group": "표정",
+     "src": "chars/n226_evelyn/media/closeup_expr_sharp.webp"
+    }
+   ]
+  },
+  {
+   "slug": "ch006_beatrice",
+   "ko": "베아트리체",
+   "desc": "라벤더 헤어 · 올라간 눈매",
+   "bones": 32,
+   "slots": 30,
+   "face_gain": "2.74×",
+   "base": "chars/ch006_beatrice",
+   "thumb": "chars/ch006_beatrice/media/closeup_setup.webp",
+   "gif": "chars/ch006_beatrice/idle.gif",
+   "sheet": "chars/ch006_beatrice/sheet.jpg",
+   "full_setup": "chars/ch006_beatrice/media/setup.webp",
+   "vp_face": {
+    "x": -193.5,
+    "y": 1642.0,
+    "width": 393,
+    "height": 393
+   },
+   "vp_full": {
+    "x": -759.5,
+    "y": -2.0,
+    "width": 1536,
+    "height": 2048
+   },
+   "closeups": [
+    {
+     "id": "setup",
+     "label": "정면 기본",
+     "group": "기본",
+     "src": "chars/ch006_beatrice/media/closeup_setup.webp"
+    },
+    {
+     "id": "idle_gaze",
+     "label": "대기 시선",
+     "group": "기본",
+     "src": "chars/ch006_beatrice/media/closeup_idle_gaze.webp"
+    },
+    {
+     "id": "idle_blink",
+     "label": "깜빡임",
+     "group": "기본",
+     "src": "chars/ch006_beatrice/media/closeup_idle_blink.webp"
+    },
+    {
+     "id": "talk_open",
+     "label": "말하기 입열기",
+     "group": "기본",
+     "src": "chars/ch006_beatrice/media/closeup_talk_open.webp"
+    },
+    {
+     "id": "gaze_up",
+     "label": "시선: 상",
+     "group": "시선",
+     "src": "chars/ch006_beatrice/media/closeup_gaze_up.webp"
+    },
+    {
+     "id": "gaze_down",
+     "label": "시선: 하",
+     "group": "시선",
+     "src": "chars/ch006_beatrice/media/closeup_gaze_down.webp"
+    },
+    {
+     "id": "gaze_left",
+     "label": "시선: 좌",
+     "group": "시선",
+     "src": "chars/ch006_beatrice/media/closeup_gaze_left.webp"
+    },
+    {
+     "id": "gaze_right",
+     "label": "시선: 우",
+     "group": "시선",
+     "src": "chars/ch006_beatrice/media/closeup_gaze_right.webp"
+    },
+    {
+     "id": "yaw_left15",
+     "label": "좌 15°",
+     "group": "회전",
+     "src": "chars/ch006_beatrice/media/closeup_yaw_left15.webp"
+    },
+    {
+     "id": "yaw_right15",
+     "label": "우 15°",
+     "group": "회전",
+     "src": "chars/ch006_beatrice/media/closeup_yaw_right15.webp"
+    },
+    {
+     "id": "yaw_left20",
+     "label": "좌 20°",
+     "group": "회전",
+     "src": "chars/ch006_beatrice/media/closeup_yaw_left20.webp"
+    },
+    {
+     "id": "yaw_right20",
+     "label": "우 20°",
+     "group": "회전",
+     "src": "chars/ch006_beatrice/media/closeup_yaw_right20.webp"
+    },
+    {
+     "id": "pitch_up10",
+     "label": "상 10°",
+     "group": "회전",
+     "src": "chars/ch006_beatrice/media/closeup_pitch_up10.webp"
+    },
+    {
+     "id": "pitch_down10",
+     "label": "하 10°",
+     "group": "회전",
+     "src": "chars/ch006_beatrice/media/closeup_pitch_down10.webp"
+    },
+    {
+     "id": "expr_happy",
+     "label": "기쁨",
+     "group": "표정",
+     "src": "chars/ch006_beatrice/media/closeup_expr_happy.webp"
+    },
+    {
+     "id": "expr_shout",
+     "label": "외침",
+     "group": "표정",
+     "src": "chars/ch006_beatrice/media/closeup_expr_shout.webp"
+    },
+    {
+     "id": "expr_pain",
+     "label": "고통",
+     "group": "표정",
+     "src": "chars/ch006_beatrice/media/closeup_expr_pain.webp"
+    },
+    {
+     "id": "expr_fluster",
+     "label": "당황",
+     "group": "표정",
+     "src": "chars/ch006_beatrice/media/closeup_expr_fluster.webp"
+    },
+    {
+     "id": "expr_charm",
+     "label": "매혹",
+     "group": "표정",
+     "src": "chars/ch006_beatrice/media/closeup_expr_charm.webp"
+    },
+    {
+     "id": "expr_sharp",
+     "label": "날카로움",
+     "group": "표정",
+     "src": "chars/ch006_beatrice/media/closeup_expr_sharp.webp"
+    }
+   ]
+  },
+  {
+   "slug": "ch147_nicole",
+   "ko": "니콜",
+   "desc": "피치 웨이브 · 둥근 인상",
+   "bones": 32,
+   "slots": 32,
+   "face_gain": "2.62×",
+   "base": "chars/ch147_nicole",
+   "thumb": "chars/ch147_nicole/media/closeup_setup.webp",
+   "gif": "chars/ch147_nicole/idle.gif",
+   "sheet": "chars/ch147_nicole/sheet.jpg",
+   "full_setup": "chars/ch147_nicole/media/setup.webp",
+   "vp_face": {
+    "x": -189.0,
+    "y": 1366.0,
+    "width": 400,
+    "height": 400
+   },
+   "vp_full": {
+    "x": -751.0,
+    "y": -282.0,
+    "width": 1536,
+    "height": 2048
+   },
+   "closeups": [
+    {
+     "id": "setup",
+     "label": "정면 기본",
+     "group": "기본",
+     "src": "chars/ch147_nicole/media/closeup_setup.webp"
+    },
+    {
+     "id": "idle_gaze",
+     "label": "대기 시선",
+     "group": "기본",
+     "src": "chars/ch147_nicole/media/closeup_idle_gaze.webp"
+    },
+    {
+     "id": "idle_blink",
+     "label": "깜빡임",
+     "group": "기본",
+     "src": "chars/ch147_nicole/media/closeup_idle_blink.webp"
+    },
+    {
+     "id": "talk_open",
+     "label": "말하기 입열기",
+     "group": "기본",
+     "src": "chars/ch147_nicole/media/closeup_talk_open.webp"
+    },
+    {
+     "id": "gaze_up",
+     "label": "시선: 상",
+     "group": "시선",
+     "src": "chars/ch147_nicole/media/closeup_gaze_up.webp"
+    },
+    {
+     "id": "gaze_down",
+     "label": "시선: 하",
+     "group": "시선",
+     "src": "chars/ch147_nicole/media/closeup_gaze_down.webp"
+    },
+    {
+     "id": "gaze_left",
+     "label": "시선: 좌",
+     "group": "시선",
+     "src": "chars/ch147_nicole/media/closeup_gaze_left.webp"
+    },
+    {
+     "id": "gaze_right",
+     "label": "시선: 우",
+     "group": "시선",
+     "src": "chars/ch147_nicole/media/closeup_gaze_right.webp"
+    },
+    {
+     "id": "yaw_left15",
+     "label": "좌 15°",
+     "group": "회전",
+     "src": "chars/ch147_nicole/media/closeup_yaw_left15.webp"
+    },
+    {
+     "id": "yaw_right15",
+     "label": "우 15°",
+     "group": "회전",
+     "src": "chars/ch147_nicole/media/closeup_yaw_right15.webp"
+    },
+    {
+     "id": "yaw_left20",
+     "label": "좌 20°",
+     "group": "회전",
+     "src": "chars/ch147_nicole/media/closeup_yaw_left20.webp"
+    },
+    {
+     "id": "yaw_right20",
+     "label": "우 20°",
+     "group": "회전",
+     "src": "chars/ch147_nicole/media/closeup_yaw_right20.webp"
+    },
+    {
+     "id": "pitch_up10",
+     "label": "상 10°",
+     "group": "회전",
+     "src": "chars/ch147_nicole/media/closeup_pitch_up10.webp"
+    },
+    {
+     "id": "pitch_down10",
+     "label": "하 10°",
+     "group": "회전",
+     "src": "chars/ch147_nicole/media/closeup_pitch_down10.webp"
+    },
+    {
+     "id": "expr_happy",
+     "label": "기쁨",
+     "group": "표정",
+     "src": "chars/ch147_nicole/media/closeup_expr_happy.webp"
+    },
+    {
+     "id": "expr_shout",
+     "label": "외침",
+     "group": "표정",
+     "src": "chars/ch147_nicole/media/closeup_expr_shout.webp"
+    },
+    {
+     "id": "expr_pain",
+     "label": "고통",
+     "group": "표정",
+     "src": "chars/ch147_nicole/media/closeup_expr_pain.webp"
+    },
+    {
+     "id": "expr_fluster",
+     "label": "당황",
+     "group": "표정",
+     "src": "chars/ch147_nicole/media/closeup_expr_fluster.webp"
+    },
+    {
+     "id": "expr_charm",
+     "label": "매혹",
+     "group": "표정",
+     "src": "chars/ch147_nicole/media/closeup_expr_charm.webp"
+    },
+    {
+     "id": "expr_sharp",
+     "label": "날카로움",
+     "group": "표정",
+     "src": "chars/ch147_nicole/media/closeup_expr_sharp.webp"
+    }
+   ]
+  },
+  {
+   "slug": "ch091_mecha",
+   "ko": "메카",
+   "desc": "고글 · 주근깨 · 활달",
+   "bones": 32,
+   "slots": 32,
+   "face_gain": "2.47×",
+   "base": "chars/ch091_mecha",
+   "thumb": "chars/ch091_mecha/media/closeup_setup.webp",
+   "gif": "chars/ch091_mecha/idle.gif",
+   "sheet": "chars/ch091_mecha/sheet.jpg",
+   "full_setup": "chars/ch091_mecha/media/setup.webp",
+   "vp_face": {
+    "x": -243.0,
+    "y": 1155.0,
+    "width": 459,
+    "height": 459
+   },
+   "vp_full": {
+    "x": -779.0,
+    "y": -384.0,
+    "width": 1536,
+    "height": 2048
+   },
+   "closeups": [
+    {
+     "id": "setup",
+     "label": "정면 기본",
+     "group": "기본",
+     "src": "chars/ch091_mecha/media/closeup_setup.webp"
+    },
+    {
+     "id": "idle_gaze",
+     "label": "대기 시선",
+     "group": "기본",
+     "src": "chars/ch091_mecha/media/closeup_idle_gaze.webp"
+    },
+    {
+     "id": "idle_blink",
+     "label": "깜빡임",
+     "group": "기본",
+     "src": "chars/ch091_mecha/media/closeup_idle_blink.webp"
+    },
+    {
+     "id": "talk_open",
+     "label": "말하기 입열기",
+     "group": "기본",
+     "src": "chars/ch091_mecha/media/closeup_talk_open.webp"
+    },
+    {
+     "id": "gaze_up",
+     "label": "시선: 상",
+     "group": "시선",
+     "src": "chars/ch091_mecha/media/closeup_gaze_up.webp"
+    },
+    {
+     "id": "gaze_down",
+     "label": "시선: 하",
+     "group": "시선",
+     "src": "chars/ch091_mecha/media/closeup_gaze_down.webp"
+    },
+    {
+     "id": "gaze_left",
+     "label": "시선: 좌",
+     "group": "시선",
+     "src": "chars/ch091_mecha/media/closeup_gaze_left.webp"
+    },
+    {
+     "id": "gaze_right",
+     "label": "시선: 우",
+     "group": "시선",
+     "src": "chars/ch091_mecha/media/closeup_gaze_right.webp"
+    },
+    {
+     "id": "yaw_left15",
+     "label": "좌 15°",
+     "group": "회전",
+     "src": "chars/ch091_mecha/media/closeup_yaw_left15.webp"
+    },
+    {
+     "id": "yaw_right15",
+     "label": "우 15°",
+     "group": "회전",
+     "src": "chars/ch091_mecha/media/closeup_yaw_right15.webp"
+    },
+    {
+     "id": "yaw_left20",
+     "label": "좌 20°",
+     "group": "회전",
+     "src": "chars/ch091_mecha/media/closeup_yaw_left20.webp"
+    },
+    {
+     "id": "yaw_right20",
+     "label": "우 20°",
+     "group": "회전",
+     "src": "chars/ch091_mecha/media/closeup_yaw_right20.webp"
+    },
+    {
+     "id": "pitch_up10",
+     "label": "상 10°",
+     "group": "회전",
+     "src": "chars/ch091_mecha/media/closeup_pitch_up10.webp"
+    },
+    {
+     "id": "pitch_down10",
+     "label": "하 10°",
+     "group": "회전",
+     "src": "chars/ch091_mecha/media/closeup_pitch_down10.webp"
+    },
+    {
+     "id": "expr_happy",
+     "label": "기쁨",
+     "group": "표정",
+     "src": "chars/ch091_mecha/media/closeup_expr_happy.webp"
+    },
+    {
+     "id": "expr_shout",
+     "label": "외침",
+     "group": "표정",
+     "src": "chars/ch091_mecha/media/closeup_expr_shout.webp"
+    },
+    {
+     "id": "expr_pain",
+     "label": "고통",
+     "group": "표정",
+     "src": "chars/ch091_mecha/media/closeup_expr_pain.webp"
+    },
+    {
+     "id": "expr_fluster",
+     "label": "당황",
+     "group": "표정",
+     "src": "chars/ch091_mecha/media/closeup_expr_fluster.webp"
+    },
+    {
+     "id": "expr_charm",
+     "label": "매혹",
+     "group": "표정",
+     "src": "chars/ch091_mecha/media/closeup_expr_charm.webp"
+    },
+    {
+     "id": "expr_sharp",
+     "label": "날카로움",
+     "group": "표정",
+     "src": "chars/ch091_mecha/media/closeup_expr_sharp.webp"
+    }
+   ]
+  },
+  {
+   "slug": "n091_tala",
+   "ko": "탈라",
+   "desc": "선글라스 · 핑크 브레이드",
+   "bones": 32,
+   "slots": 33,
+   "face_gain": "2.57×",
+   "base": "chars/n091_tala",
+   "thumb": "chars/n091_tala/media/closeup_setup.webp",
+   "gif": "chars/n091_tala/idle.gif",
+   "sheet": "chars/n091_tala/sheet.jpg",
+   "full_setup": "chars/n091_tala/media/setup.webp",
+   "vp_face": {
+    "x": -195.5,
+    "y": 1322.0,
+    "width": 388,
+    "height": 388
+   },
+   "vp_full": {
+    "x": -768.5,
+    "y": -258.0,
+    "width": 1536,
+    "height": 2048
+   },
+   "closeups": [
+    {
+     "id": "setup",
+     "label": "정면 기본",
+     "group": "기본",
+     "src": "chars/n091_tala/media/closeup_setup.webp"
+    },
+    {
+     "id": "idle_gaze",
+     "label": "대기 시선",
+     "group": "기본",
+     "src": "chars/n091_tala/media/closeup_idle_gaze.webp"
+    },
+    {
+     "id": "idle_blink",
+     "label": "깜빡임",
+     "group": "기본",
+     "src": "chars/n091_tala/media/closeup_idle_blink.webp"
+    },
+    {
+     "id": "talk_open",
+     "label": "말하기 입열기",
+     "group": "기본",
+     "src": "chars/n091_tala/media/closeup_talk_open.webp"
+    },
+    {
+     "id": "gaze_up",
+     "label": "시선: 상",
+     "group": "시선",
+     "src": "chars/n091_tala/media/closeup_gaze_up.webp"
+    },
+    {
+     "id": "gaze_down",
+     "label": "시선: 하",
+     "group": "시선",
+     "src": "chars/n091_tala/media/closeup_gaze_down.webp"
+    },
+    {
+     "id": "gaze_left",
+     "label": "시선: 좌",
+     "group": "시선",
+     "src": "chars/n091_tala/media/closeup_gaze_left.webp"
+    },
+    {
+     "id": "gaze_right",
+     "label": "시선: 우",
+     "group": "시선",
+     "src": "chars/n091_tala/media/closeup_gaze_right.webp"
+    },
+    {
+     "id": "yaw_left15",
+     "label": "좌 15°",
+     "group": "회전",
+     "src": "chars/n091_tala/media/closeup_yaw_left15.webp"
+    },
+    {
+     "id": "yaw_right15",
+     "label": "우 15°",
+     "group": "회전",
+     "src": "chars/n091_tala/media/closeup_yaw_right15.webp"
+    },
+    {
+     "id": "yaw_left20",
+     "label": "좌 20°",
+     "group": "회전",
+     "src": "chars/n091_tala/media/closeup_yaw_left20.webp"
+    },
+    {
+     "id": "yaw_right20",
+     "label": "우 20°",
+     "group": "회전",
+     "src": "chars/n091_tala/media/closeup_yaw_right20.webp"
+    },
+    {
+     "id": "pitch_up10",
+     "label": "상 10°",
+     "group": "회전",
+     "src": "chars/n091_tala/media/closeup_pitch_up10.webp"
+    },
+    {
+     "id": "pitch_down10",
+     "label": "하 10°",
+     "group": "회전",
+     "src": "chars/n091_tala/media/closeup_pitch_down10.webp"
+    },
+    {
+     "id": "expr_happy",
+     "label": "기쁨",
+     "group": "표정",
+     "src": "chars/n091_tala/media/closeup_expr_happy.webp"
+    },
+    {
+     "id": "expr_shout",
+     "label": "외침",
+     "group": "표정",
+     "src": "chars/n091_tala/media/closeup_expr_shout.webp"
+    },
+    {
+     "id": "expr_pain",
+     "label": "고통",
+     "group": "표정",
+     "src": "chars/n091_tala/media/closeup_expr_pain.webp"
+    },
+    {
+     "id": "expr_fluster",
+     "label": "당황",
+     "group": "표정",
+     "src": "chars/n091_tala/media/closeup_expr_fluster.webp"
+    },
+    {
+     "id": "expr_charm",
+     "label": "매혹",
+     "group": "표정",
+     "src": "chars/n091_tala/media/closeup_expr_charm.webp"
+    },
+    {
+     "id": "expr_sharp",
+     "label": "날카로움",
+     "group": "표정",
+     "src": "chars/n091_tala/media/closeup_expr_sharp.webp"
+    }
+   ]
+  },
+  {
+   "slug": "n150_eugenia",
+   "ko": "유제니아",
+   "desc": "퍼플 탑햇 · 땋은 머리",
+   "bones": 32,
+   "slots": 32,
+   "face_gain": "2.53×",
+   "base": "chars/n150_eugenia",
+   "thumb": "chars/n150_eugenia/media/closeup_setup.webp",
+   "gif": "chars/n150_eugenia/idle.gif",
+   "sheet": "chars/n150_eugenia/sheet.jpg",
+   "full_setup": "chars/n150_eugenia/media/setup.webp",
+   "vp_face": {
+    "x": -148.8,
+    "y": 1496.0,
+    "width": 316,
+    "height": 316
+   },
+   "vp_full": {
+    "x": -755.8,
+    "y": -50.0,
+    "width": 1536,
+    "height": 2048
+   },
+   "closeups": [
+    {
+     "id": "setup",
+     "label": "정면 기본",
+     "group": "기본",
+     "src": "chars/n150_eugenia/media/closeup_setup.webp"
+    },
+    {
+     "id": "idle_gaze",
+     "label": "대기 시선",
+     "group": "기본",
+     "src": "chars/n150_eugenia/media/closeup_idle_gaze.webp"
+    },
+    {
+     "id": "idle_blink",
+     "label": "깜빡임",
+     "group": "기본",
+     "src": "chars/n150_eugenia/media/closeup_idle_blink.webp"
+    },
+    {
+     "id": "talk_open",
+     "label": "말하기 입열기",
+     "group": "기본",
+     "src": "chars/n150_eugenia/media/closeup_talk_open.webp"
+    },
+    {
+     "id": "gaze_up",
+     "label": "시선: 상",
+     "group": "시선",
+     "src": "chars/n150_eugenia/media/closeup_gaze_up.webp"
+    },
+    {
+     "id": "gaze_down",
+     "label": "시선: 하",
+     "group": "시선",
+     "src": "chars/n150_eugenia/media/closeup_gaze_down.webp"
+    },
+    {
+     "id": "gaze_left",
+     "label": "시선: 좌",
+     "group": "시선",
+     "src": "chars/n150_eugenia/media/closeup_gaze_left.webp"
+    },
+    {
+     "id": "gaze_right",
+     "label": "시선: 우",
+     "group": "시선",
+     "src": "chars/n150_eugenia/media/closeup_gaze_right.webp"
+    },
+    {
+     "id": "yaw_left15",
+     "label": "좌 15°",
+     "group": "회전",
+     "src": "chars/n150_eugenia/media/closeup_yaw_left15.webp"
+    },
+    {
+     "id": "yaw_right15",
+     "label": "우 15°",
+     "group": "회전",
+     "src": "chars/n150_eugenia/media/closeup_yaw_right15.webp"
+    },
+    {
+     "id": "yaw_left20",
+     "label": "좌 20°",
+     "group": "회전",
+     "src": "chars/n150_eugenia/media/closeup_yaw_left20.webp"
+    },
+    {
+     "id": "yaw_right20",
+     "label": "우 20°",
+     "group": "회전",
+     "src": "chars/n150_eugenia/media/closeup_yaw_right20.webp"
+    },
+    {
+     "id": "pitch_up10",
+     "label": "상 10°",
+     "group": "회전",
+     "src": "chars/n150_eugenia/media/closeup_pitch_up10.webp"
+    },
+    {
+     "id": "pitch_down10",
+     "label": "하 10°",
+     "group": "회전",
+     "src": "chars/n150_eugenia/media/closeup_pitch_down10.webp"
+    },
+    {
+     "id": "expr_happy",
+     "label": "기쁨",
+     "group": "표정",
+     "src": "chars/n150_eugenia/media/closeup_expr_happy.webp"
+    },
+    {
+     "id": "expr_shout",
+     "label": "외침",
+     "group": "표정",
+     "src": "chars/n150_eugenia/media/closeup_expr_shout.webp"
+    },
+    {
+     "id": "expr_pain",
+     "label": "고통",
+     "group": "표정",
+     "src": "chars/n150_eugenia/media/closeup_expr_pain.webp"
+    },
+    {
+     "id": "expr_fluster",
+     "label": "당황",
+     "group": "표정",
+     "src": "chars/n150_eugenia/media/closeup_expr_fluster.webp"
+    },
+    {
+     "id": "expr_charm",
+     "label": "매혹",
+     "group": "표정",
+     "src": "chars/n150_eugenia/media/closeup_expr_charm.webp"
+    },
+    {
+     "id": "expr_sharp",
+     "label": "날카로움",
+     "group": "표정",
+     "src": "chars/n150_eugenia/media/closeup_expr_sharp.webp"
+    }
+   ]
+  },
+  {
+   "slug": "ch068_camille",
+   "ko": "카밀",
+   "desc": "안경 · 붉은 눈동자",
+   "bones": 32,
+   "slots": 34,
+   "face_gain": "2.66×",
+   "base": "chars/ch068_camille",
+   "thumb": "chars/ch068_camille/media/closeup_setup.webp",
+   "gif": "chars/ch068_camille/idle.gif",
+   "sheet": "chars/ch068_camille/sheet.jpg",
+   "full_setup": "chars/ch068_camille/media/setup.webp",
+   "vp_face": {
+    "x": -197.5,
+    "y": 1615.0,
+    "width": 411,
+    "height": 411
+   },
+   "vp_full": {
+    "x": -757.5,
+    "y": -22.0,
+    "width": 1536,
+    "height": 2048
+   },
+   "closeups": [
+    {
+     "id": "setup",
+     "label": "정면 기본",
+     "group": "기본",
+     "src": "chars/ch068_camille/media/closeup_setup.webp"
+    },
+    {
+     "id": "idle_gaze",
+     "label": "대기 시선",
+     "group": "기본",
+     "src": "chars/ch068_camille/media/closeup_idle_gaze.webp"
+    },
+    {
+     "id": "idle_blink",
+     "label": "깜빡임",
+     "group": "기본",
+     "src": "chars/ch068_camille/media/closeup_idle_blink.webp"
+    },
+    {
+     "id": "talk_open",
+     "label": "말하기 입열기",
+     "group": "기본",
+     "src": "chars/ch068_camille/media/closeup_talk_open.webp"
+    },
+    {
+     "id": "gaze_up",
+     "label": "시선: 상",
+     "group": "시선",
+     "src": "chars/ch068_camille/media/closeup_gaze_up.webp"
+    },
+    {
+     "id": "gaze_down",
+     "label": "시선: 하",
+     "group": "시선",
+     "src": "chars/ch068_camille/media/closeup_gaze_down.webp"
+    },
+    {
+     "id": "gaze_left",
+     "label": "시선: 좌",
+     "group": "시선",
+     "src": "chars/ch068_camille/media/closeup_gaze_left.webp"
+    },
+    {
+     "id": "gaze_right",
+     "label": "시선: 우",
+     "group": "시선",
+     "src": "chars/ch068_camille/media/closeup_gaze_right.webp"
+    },
+    {
+     "id": "yaw_left15",
+     "label": "좌 15°",
+     "group": "회전",
+     "src": "chars/ch068_camille/media/closeup_yaw_left15.webp"
+    },
+    {
+     "id": "yaw_right15",
+     "label": "우 15°",
+     "group": "회전",
+     "src": "chars/ch068_camille/media/closeup_yaw_right15.webp"
+    },
+    {
+     "id": "yaw_left20",
+     "label": "좌 20°",
+     "group": "회전",
+     "src": "chars/ch068_camille/media/closeup_yaw_left20.webp"
+    },
+    {
+     "id": "yaw_right20",
+     "label": "우 20°",
+     "group": "회전",
+     "src": "chars/ch068_camille/media/closeup_yaw_right20.webp"
+    },
+    {
+     "id": "pitch_up10",
+     "label": "상 10°",
+     "group": "회전",
+     "src": "chars/ch068_camille/media/closeup_pitch_up10.webp"
+    },
+    {
+     "id": "pitch_down10",
+     "label": "하 10°",
+     "group": "회전",
+     "src": "chars/ch068_camille/media/closeup_pitch_down10.webp"
+    },
+    {
+     "id": "expr_happy",
+     "label": "기쁨",
+     "group": "표정",
+     "src": "chars/ch068_camille/media/closeup_expr_happy.webp"
+    },
+    {
+     "id": "expr_shout",
+     "label": "외침",
+     "group": "표정",
+     "src": "chars/ch068_camille/media/closeup_expr_shout.webp"
+    },
+    {
+     "id": "expr_pain",
+     "label": "고통",
+     "group": "표정",
+     "src": "chars/ch068_camille/media/closeup_expr_pain.webp"
+    },
+    {
+     "id": "expr_fluster",
+     "label": "당황",
+     "group": "표정",
+     "src": "chars/ch068_camille/media/closeup_expr_fluster.webp"
+    },
+    {
+     "id": "expr_charm",
+     "label": "매혹",
+     "group": "표정",
+     "src": "chars/ch068_camille/media/closeup_expr_charm.webp"
+    },
+    {
+     "id": "expr_sharp",
+     "label": "날카로움",
+     "group": "표정",
+     "src": "chars/ch068_camille/media/closeup_expr_sharp.webp"
+    }
+   ]
+  }
+ ],
+ "sheets": [
+  {
+   "id": "compare_all8",
+   "file": "sheets/overnight_compare_all8.jpg",
+   "title": "8캐릭터 전체 쇼케이스 (전신 + 2.5D 회전 + 표정 6종)",
+   "desc": "1536×2048 전신 렌더와 768×768 WebGL GPU 직렌더 클로즈업 통합 시트"
+  },
+  {
+   "id": "eyebrow_2x",
+   "file": "sheets/overnight_eyebrow_2x_check.jpg",
+   "title": "눈썹·눈 2× 고해상도 클로즈업 검수",
+   "desc": "원본 vs 2× setup · 깜빡임(눈썹 유지) · happy · pain · charm 비교"
+  },
+  {
+   "id": "gaze_4way",
+   "file": "sheets/gaze_4way_all8.jpg",
+   "title": "상하좌우 동공 시선 + 2.5D 고개 회전 동기화",
+   "desc": "외전/내전 비대칭 안구 이동 + 상안검/눈썹 추종 + 좌우 20° / 상하 10°"
+  },
+  {
+   "id": "unity_vs_spine",
+   "file": "sheets/overnight_unity_vs_spine.jpg",
+   "title": "Spine 4.3 WebGL vs Unity 6000.3.29f1 URP 비교",
+   "desc": "n001 · n226 · ch006 양 엔진 동일 32본/2× 텍스처 1536×2048 렌더 검증"
+  }
+ ],
+ "anims": [
+  {
+   "id": "idle",
+   "label": "대기 (idle)",
+   "group": "기본"
+  },
+  {
+   "id": "talk",
+   "label": "말하기 (talk)",
+   "group": "기본"
+  },
+  {
+   "id": "gaze_4way",
+   "label": "시선 4방향",
+   "group": "시선"
+  },
+  {
+   "id": "gaze_up",
+   "label": "위 보기",
+   "group": "시선"
+  },
+  {
+   "id": "gaze_down",
+   "label": "아래 보기",
+   "group": "시선"
+  },
+  {
+   "id": "gaze_left",
+   "label": "왼쪽 보기",
+   "group": "시선"
+  },
+  {
+   "id": "gaze_right",
+   "label": "오른쪽 보기",
+   "group": "시선"
+  },
+  {
+   "id": "turn_yaw15",
+   "label": "좌우 15°",
+   "group": "회전"
+  },
+  {
+   "id": "turn_yaw20",
+   "label": "좌우 20°",
+   "group": "회전"
+  },
+  {
+   "id": "nod_pitch10",
+   "label": "상하 10°",
+   "group": "회전"
+  },
+  {
+   "id": "expr_happy",
+   "label": "기쁨 (happy)",
+   "group": "표정"
+  },
+  {
+   "id": "expr_shout",
+   "label": "외침 (shout)",
+   "group": "표정"
+  },
+  {
+   "id": "expr_pain",
+   "label": "고통 (pain)",
+   "group": "표정"
+  },
+  {
+   "id": "expr_fluster",
+   "label": "당황 (fluster)",
+   "group": "표정"
+  },
+  {
+   "id": "expr_charm",
+   "label": "매혹 (charm)",
+   "group": "표정"
+  },
+  {
+   "id": "expr_sharp",
+   "label": "날카로움 (sharp)",
+   "group": "표정"
+  }
+ ]
+}

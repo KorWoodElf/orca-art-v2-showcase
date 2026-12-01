@@ -1,0 +1,100 @@
+atlas.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+pma: true
+repeat: none
+topwear
+  bounds: 4,4,898,1858
+back_hair
+  bounds: 906,4,462,1476
+handwear-r
+  bounds: 1372,4,364,1476
+handwear-l
+  bounds: 1740,4,340,1416
+legwear
+  bounds: 2084,4,532,1408
+objects
+  bounds: 2620,4,186,1170
+bottomwear
+  bounds: 2810,4,840,1096
+neck
+  bounds: 3654,4,434,696
+face
+  bounds: 4,1866,382,500
+front_hair
+  bounds: 390,1866,444,492
+headwear
+  bounds: 838,1866,434,184
+ears-l
+  bounds: 1276,1866,142,174
+ears-r
+  bounds: 1422,1866,146,172
+expr/lid_closed
+  bounds: 1572,1866,364,156
+expr/brow_happy
+  bounds: 1940,1866,364,156
+expr/brow_lash_happy
+  bounds: 2308,1866,364,156
+expr/brow_shout
+  bounds: 2676,1866,364,156
+expr/brow_lash_shout
+  bounds: 3044,1866,364,156
+expr/brow_pain
+  bounds: 3412,1866,364,156
+expr/brow_lash_pain
+  bounds: 4,2370,364,156
+expr/brow_fluster
+  bounds: 372,2370,364,156
+expr/brow_lash_fluster
+  bounds: 740,2370,364,156
+expr/brow_charm
+  bounds: 1108,2370,364,156
+expr/brow_lash_charm
+  bounds: 1476,2370,364,156
+expr/brow_sharp
+  bounds: 1844,2370,364,156
+expr/brow_lash_sharp
+  bounds: 2212,2370,364,156
+expr/m_smile
+  bounds: 2580,2370,148,150
+expr/m_shout
+  bounds: 2732,2370,148,150
+expr/m_pain
+  bounds: 2884,2370,148,150
+expr/m_fluster
+  bounds: 3036,2370,148,150
+expr/m_charm
+  bounds: 3188,2370,148,150
+expr/m_talk
+  bounds: 3340,2370,124,102
+expr/m_closed
+  bounds: 3468,2370,124,102
+expr/blush_happy
+  bounds: 3596,2370,288,90
+expr/blush_fluster
+  bounds: 4,2530,288,90
+nose
+  bounds: 296,2530,24,76
+expr/o_sweat
+  bounds: 324,2530,44,66
+expr/o_blush
+  bounds: 372,2530,278,48
+eyebrow-l
+  bounds: 654,2530,156,44
+eyelash-l
+  bounds: 814,2530,98,44
+eyelash-r
+  bounds: 916,2530,102,40
+irides-l
+  bounds: 1022,2530,44,40
+irides-r
+  bounds: 1070,2530,40,40
+eyewhite-l
+  bounds: 1114,2530,88,36
+eyewhite-r
+  bounds: 1206,2530,84,32
+eyebrow-r
+  bounds: 1294,2530,74,28
+mouth
+  bounds: 1372,2530,56,12

@@ -1,0 +1,102 @@
+atlas.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+pma: true
+repeat: none
+legwear
+  bounds: 4,4,824,2280
+topwear
+  bounds: 832,4,824,2086
+back_hair
+  bounds: 1660,4,558,1436
+handwear-r
+  bounds: 2222,4,306,1394
+handwear-l
+  bounds: 2532,4,286,1262
+objects
+  bounds: 2822,4,346,812
+front_hair
+  bounds: 3172,4,354,632
+headwear
+  bounds: 3530,4,530,446
+neck
+  bounds: 4,2288,286,354
+face
+  bounds: 294,2288,358,342
+bottomwear
+  bounds: 656,2288,620,324
+expr/lid_closed
+  bounds: 1280,2288,350,166
+expr/brow_happy
+  bounds: 1634,2288,350,166
+expr/brow_lash_happy
+  bounds: 1988,2288,350,166
+expr/brow_shout
+  bounds: 2342,2288,350,166
+expr/brow_lash_shout
+  bounds: 2696,2288,350,166
+expr/brow_pain
+  bounds: 3050,2288,350,166
+expr/brow_lash_pain
+  bounds: 3404,2288,350,166
+expr/brow_fluster
+  bounds: 4,2646,350,166
+expr/brow_lash_fluster
+  bounds: 358,2646,350,166
+expr/brow_charm
+  bounds: 712,2646,350,166
+expr/brow_lash_charm
+  bounds: 1066,2646,350,166
+expr/brow_sharp
+  bounds: 1420,2646,350,166
+expr/brow_lash_sharp
+  bounds: 1774,2646,350,166
+ears-r
+  bounds: 2128,2646,104,164
+ears-l
+  bounds: 2236,2646,100,162
+expr/m_smile
+  bounds: 2340,2646,182,156
+expr/m_shout
+  bounds: 2526,2646,182,156
+expr/m_pain
+  bounds: 2712,2646,182,156
+expr/m_fluster
+  bounds: 2898,2646,182,156
+expr/m_charm
+  bounds: 3084,2646,182,156
+expr/m_talk
+  bounds: 3270,2646,182,156
+expr/m_closed
+  bounds: 3456,2646,182,156
+expr/o_sweat
+  bounds: 3642,2646,44,64
+nose
+  bounds: 3690,2646,20,56
+eyebrow-r
+  bounds: 3714,2646,118,52
+irides-r
+  bounds: 3836,2646,44,44
+irides-l
+  bounds: 3884,2646,44,44
+expr/blush_happy
+  bounds: 4,2816,268,40
+expr/blush_fluster
+  bounds: 276,2816,268,40
+expr/blush_charm
+  bounds: 548,2816,268,40
+expr/o_blush
+  bounds: 820,2816,268,40
+eyebrow-l
+  bounds: 1092,2816,112,40
+eyelash-l
+  bounds: 1208,2816,108,36
+mouth
+  bounds: 1320,2816,104,36
+eyewhite-l
+  bounds: 1428,2816,88,36
+eyelash-r
+  bounds: 1520,2816,108,32
+eyewhite-r
+  bounds: 1632,2816,76,32

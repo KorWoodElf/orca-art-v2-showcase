@@ -1,0 +1,102 @@
+atlas.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+pma: true
+repeat: none
+objects
+  bounds: 4,4,580,3144
+legwear
+  bounds: 588,4,788,2736
+topwear
+  bounds: 1380,4,896,2366
+handwear-l
+  bounds: 2280,4,372,1492
+back_hair
+  bounds: 2656,4,434,1204
+handwear-r
+  bounds: 3094,4,558,1110
+front_hair
+  bounds: 3656,4,396,574
+face
+  bounds: 4,3152,356,408
+neck
+  bounds: 364,3152,286,342
+headwear
+  bounds: 654,3152,384,244
+ears-r
+  bounds: 1042,3152,124,170
+ears-l
+  bounds: 1170,3152,82,156
+expr/m_smile
+  bounds: 1256,3152,150,154
+expr/m_shout
+  bounds: 1410,3152,150,154
+expr/m_pain
+  bounds: 1564,3152,150,154
+expr/m_fluster
+  bounds: 1718,3152,150,154
+expr/m_charm
+  bounds: 1872,3152,150,154
+expr/lid_closed
+  bounds: 2026,3152,344,152
+expr/brow_happy
+  bounds: 2374,3152,344,152
+expr/brow_lash_happy
+  bounds: 2722,3152,344,152
+expr/brow_shout
+  bounds: 3070,3152,344,152
+expr/brow_lash_shout
+  bounds: 3418,3152,344,152
+expr/brow_pain
+  bounds: 4,3564,344,152
+expr/brow_lash_pain
+  bounds: 352,3564,344,152
+expr/brow_fluster
+  bounds: 700,3564,344,152
+expr/brow_lash_fluster
+  bounds: 1048,3564,344,152
+expr/brow_charm
+  bounds: 1396,3564,344,152
+expr/brow_lash_charm
+  bounds: 1744,3564,344,152
+expr/brow_sharp
+  bounds: 2092,3564,344,152
+expr/brow_lash_sharp
+  bounds: 2440,3564,344,152
+nose
+  bounds: 2788,3564,40,120
+expr/m_talk
+  bounds: 2832,3564,126,106
+expr/m_closed
+  bounds: 2962,3564,126,106
+earwear
+  bounds: 3092,3564,76,98
+expr/blush_happy
+  bounds: 3172,3564,260,78
+expr/blush_fluster
+  bounds: 3436,3564,260,78
+expr/blush_charm
+  bounds: 3700,3564,260,78
+expr/o_sweat
+  bounds: 3964,3564,44,62
+eyebrow-l
+  bounds: 4,3720,124,52
+expr/o_blush
+  bounds: 132,3720,272,44
+eyelash-l
+  bounds: 408,3720,112,44
+irides-l
+  bounds: 524,3720,44,44
+eyelash-r
+  bounds: 572,3720,104,42
+eyebrow-r
+  bounds: 680,3720,98,42
+irides-r
+  bounds: 782,3720,42,42
+eyewhite-r
+  bounds: 828,3720,88,36
+eyewhite-l
+  bounds: 920,3720,84,34
+mouth
+  bounds: 1008,3720,64,24

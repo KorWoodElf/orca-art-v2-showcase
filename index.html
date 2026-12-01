@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orca Art V2 — 캐릭터 연출 & 고해상도 쇼케이스</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23171a23'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%237c9cff' font-family='sans-serif' font-weight='bold'>V2</text></svg>">
+<link rel="stylesheet" href="assets/spine_player/spine-player.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="badge">V2 · 2× SSAA · 32 Bones</span>
+      <h1>캐릭터 연출 모바일 뷰어</h1>
+    </div>
+    <nav class="main-tabs" role="tablist">
+      <button class="tab-btn active" data-tab="live">라이브 Spine</button>
+      <button class="tab-btn" data-tab="closeups">768×768 클로즈업</button>
+      <button class="tab-btn" data-tab="sheets">비교 시트 4종</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="summary-strip" id="summary-strip">
+    <div class="stat-pill"><strong>8/8 PASS</strong><span>G1·G2·G3 게이트</span></div>
+    <div class="stat-pill"><strong>1536×2048</strong><span>전신 SSAA · 2× 텍스처</span></div>
+    <div class="stat-pill"><strong>2.44×~2.74×</strong><span>얼굴 선명도 (900p 대비)</span></div>
+    <div class="stat-pill"><strong>71/71 OK</strong><span>Unity URP 3종 포함</span></div>
+  </section>
+
+  <section id="tab-live" class="tab-panel active">
+    <div class="char-strip" id="live-char-strip"></div>
+
+    <div class="live-layout">
+      <div class="stage-card">
+        <div class="stage-toolbar">
+          <div class="char-meta">
+            <h2 id="live-char-title"></h2>
+            <p id="live-char-sub"></p>
+          </div>
+          <div class="view-modes">
+            <button class="mode-btn active" data-mode="face">얼굴 클로즈업</button>
+            <button class="mode-btn" data-mode="full">전신 보기</button>
+            <button class="mode-btn" data-mode="gif">GIF</button>
+          </div>
+        </div>
+        <div class="player-wrap">
+          <div id="spine-mount"></div>
+          <img id="gif-mount" alt="idle gif" hidden>
+          <div id="player-loading" class="loading-overlay">WebGL 로딩 중...</div>
+        </div>
+      </div>
+
+      <div class="controls-card">
+        <div id="anim-groups"></div>
+        <div class="quick-links">
+          <button class="secondary-btn" id="open-char-sheet">개별 요약 시트 보기</button>
+          <button class="secondary-btn" id="open-char-setup">전신 원본 크기 보기</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-closeups" class="tab-panel">
+    <div class="filter-bar">
+      <div class="char-strip compact" id="closeup-char-strip"></div>
+      <div class="cat-chips" id="closeup-cat-chips">
+        <button class="chip active" data-cat="ALL">전체 (20)</button>
+        <button class="chip" data-cat="기본">기본·깜빡임</button>
+        <button class="chip" data-cat="시선">시선 4방향</button>
+        <button class="chip" data-cat="회전">2.5D 회전</button>
+        <button class="chip" data-cat="표정">표정 6종</button>
+      </div>
+    </div>
+    <div class="closeup-grid" id="closeup-grid"></div>
+  </section>
+
+  <section id="tab-sheets" class="tab-panel">
+    <div class="sheets-grid" id="sheets-grid"></div>
+  </section>
+</main>
+
+<div id="lightbox" class="lightbox" hidden>
+  <div class="lb-backdrop"></div>
+  <div class="lb-dialog">
+    <div class="lb-bar">
+      <span id="lb-title"></span>
+      <div class="lb-actions">
+        <a id="lb-raw" target="_blank" rel="noopener">원본 새탭</a>
+        <button id="lb-prev" aria-label="이전">◀</button>
+        <button id="lb-next" aria-label="다음">▶</button>
+        <button id="lb-close" aria-label="닫기">✕</button>
+      </div>
+    </div>
+    <div class="lb-body">
+      <img id="lb-img" alt="">
+    </div>
+  </div>
+</div>
+
+<script src="assets/spine_player/spine-player.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

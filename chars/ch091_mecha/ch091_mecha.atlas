@@ -1,0 +1,100 @@
+atlas.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+pma: true
+repeat: none
+bottomwear
+  bounds: 4,4,910,1900
+handwear-r
+  bounds: 918,4,398,1386
+handwear-l
+  bounds: 1320,4,504,1136
+topwear
+  bounds: 1828,4,704,1012
+footwear
+  bounds: 2536,4,862,744
+back_hair
+  bounds: 3402,4,622,660
+objects
+  bounds: 4,1908,214,642
+front_hair
+  bounds: 222,1908,392,570
+face
+  bounds: 618,1908,408,488
+headwear
+  bounds: 1030,1908,450,348
+neck
+  bounds: 1484,1908,280,248
+expr/lid_closed
+  bounds: 1768,1908,392,232
+expr/brow_happy
+  bounds: 2164,1908,392,232
+expr/brow_lash_happy
+  bounds: 2560,1908,392,232
+expr/brow_shout
+  bounds: 2956,1908,392,232
+expr/brow_lash_shout
+  bounds: 3352,1908,392,232
+expr/brow_pain
+  bounds: 4,2554,392,232
+expr/brow_lash_pain
+  bounds: 400,2554,392,232
+expr/brow_fluster
+  bounds: 796,2554,392,232
+expr/brow_lash_fluster
+  bounds: 1192,2554,392,232
+expr/brow_charm
+  bounds: 1588,2554,392,232
+expr/brow_lash_charm
+  bounds: 1984,2554,392,232
+expr/brow_sharp
+  bounds: 2380,2554,392,232
+expr/brow_lash_sharp
+  bounds: 2776,2554,392,232
+expr/m_smile
+  bounds: 3172,2554,220,190
+expr/m_shout
+  bounds: 3396,2554,220,190
+expr/m_pain
+  bounds: 3620,2554,220,190
+expr/m_fluster
+  bounds: 3844,2554,220,190
+expr/m_charm
+  bounds: 4,2790,220,190
+expr/m_talk
+  bounds: 228,2790,220,190
+expr/m_closed
+  bounds: 452,2790,220,190
+ears-r
+  bounds: 676,2790,116,180
+ears-l
+  bounds: 796,2790,112,180
+expr/blush_fluster
+  bounds: 912,2790,320,92
+expr/blush_charm
+  bounds: 1236,2790,320,92
+expr/o_blush
+  bounds: 1560,2790,320,92
+eyelash-r
+  bounds: 1884,2790,104,80
+eyelash-l
+  bounds: 1992,2790,104,72
+eyewhite-r
+  bounds: 2100,2790,88,72
+eyewhite-l
+  bounds: 2192,2790,80,72
+expr/o_sweat
+  bounds: 2276,2790,50,72
+eyebrow-l
+  bounds: 2330,2790,120,70
+mouth
+  bounds: 2454,2790,136,64
+irides-r
+  bounds: 2594,2790,46,64
+irides-l
+  bounds: 2644,2790,44,64
+eyebrow-r
+  bounds: 2692,2790,120,62
+nose
+  bounds: 2816,2790,32,48

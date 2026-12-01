@@ -1,0 +1,113 @@
+atlas.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+pma: true
+repeat: none
+topwear
+  bounds: 4,4,860,3184
+legwear
+  bounds: 868,4,896,2464
+bottomwear
+  bounds: 1768,4,512,1890
+handwear-l
+  bounds: 2284,4,386,1514
+handwear-r
+  bounds: 2674,4,832,1412
+
+atlas_2.png
+size: 4096,2048
+format: RGBA8888
+filter: Linear,Linear
+pma: true
+repeat: none
+back_hair
+  bounds: 4,4,588,1382
+objects
+  bounds: 596,4,926,1086
+front_hair
+  bounds: 1526,4,540,968
+footwear
+  bounds: 2070,4,356,524
+face
+  bounds: 2430,4,388,450
+neck
+  bounds: 2822,4,270,320
+expr/lid_closed
+  bounds: 3096,4,368,194
+expr/brow_happy
+  bounds: 3468,4,368,194
+expr/brow_lash_happy
+  bounds: 4,1390,368,194
+expr/brow_shout
+  bounds: 376,1390,368,194
+expr/brow_lash_shout
+  bounds: 748,1390,368,194
+expr/brow_pain
+  bounds: 1120,1390,368,194
+expr/brow_lash_pain
+  bounds: 1492,1390,368,194
+expr/brow_fluster
+  bounds: 1864,1390,368,194
+expr/brow_lash_fluster
+  bounds: 2236,1390,368,194
+expr/brow_charm
+  bounds: 2608,1390,368,194
+expr/brow_lash_charm
+  bounds: 2980,1390,368,194
+expr/brow_sharp
+  bounds: 3352,1390,368,194
+expr/brow_lash_sharp
+  bounds: 3724,1390,368,194
+expr/m_smile
+  bounds: 4,1588,186,174
+expr/m_shout
+  bounds: 194,1588,186,174
+expr/m_pain
+  bounds: 384,1588,186,174
+expr/m_fluster
+  bounds: 574,1588,186,174
+expr/m_charm
+  bounds: 764,1588,186,174
+expr/m_talk
+  bounds: 954,1588,186,174
+expr/m_closed
+  bounds: 1144,1588,186,174
+ears-l
+  bounds: 1334,1588,76,166
+earwear
+  bounds: 1414,1588,346,152
+ears-r
+  bounds: 1764,1588,106,140
+eyewear
+  bounds: 1874,1588,376,88
+expr/blush_happy
+  bounds: 2254,1588,300,72
+expr/blush_fluster
+  bounds: 2558,1588,300,72
+expr/blush_charm
+  bounds: 2862,1588,300,72
+expr/o_blush
+  bounds: 3166,1588,300,72
+expr/o_sweat
+  bounds: 3470,1588,44,68
+nose
+  bounds: 3518,1588,24,64
+eyebrow-l
+  bounds: 3546,1588,138,62
+eyebrow-r
+  bounds: 3688,1588,120,46
+mouth
+  bounds: 3812,1588,100,44
+irides-l
+  bounds: 3916,1588,48,44
+irides-r
+  bounds: 3968,1588,44,44
+eyelash-l
+  bounds: 4,1766,108,40
+eyelash-r
+  bounds: 116,1766,100,40
+eyewhite-r
+  bounds: 220,1766,76,32
+eyewhite-l
+  bounds: 300,1766,76,32
