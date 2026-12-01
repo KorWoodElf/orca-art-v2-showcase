@@ -1,7 +1,7 @@
 atlas.png
 size: 4096,4096
 format: RGBA8888
-filter: Linear,Linear
+filter: MipMapLinearLinear,Linear
 pma: true
 repeat: none
 objects
