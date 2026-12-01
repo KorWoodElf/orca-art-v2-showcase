@@ -6,7 +6,7 @@
    "desc": "군복 제복 · 모자",
    "bones": 32,
    "slots": 32,
-   "face_gain": "2.44×",
+   "face_gain": "3× 두부 (Lap +8.8%)",
    "base": "chars/n001_hildegard",
    "thumb": "chars/n001_hildegard/media/closeup_setup.webp",
    "gif": "chars/n001_hildegard/idle.gif",
@@ -153,7 +153,7 @@
    "desc": "금장 티아라 · 사이드 뱅",
    "bones": 32,
    "slots": 32,
-   "face_gain": "2.48×",
+   "face_gain": "3× 두부 (Lap +10.8%)",
    "base": "chars/n226_evelyn",
    "thumb": "chars/n226_evelyn/media/closeup_setup.webp",
    "gif": "chars/n226_evelyn/idle.gif",
@@ -300,7 +300,7 @@
    "desc": "라벤더 헤어 · 올라간 눈매",
    "bones": 32,
    "slots": 30,
-   "face_gain": "2.74×",
+   "face_gain": "3× 두부 (Lap +9.1%)",
    "base": "chars/ch006_beatrice",
    "thumb": "chars/ch006_beatrice/media/closeup_setup.webp",
    "gif": "chars/ch006_beatrice/idle.gif",
@@ -447,7 +447,7 @@
    "desc": "피치 웨이브 · 둥근 인상",
    "bones": 32,
    "slots": 32,
-   "face_gain": "2.62×",
+   "face_gain": "3× 두부 (Lap +15.3%)",
    "base": "chars/ch147_nicole",
    "thumb": "chars/ch147_nicole/media/closeup_setup.webp",
    "gif": "chars/ch147_nicole/idle.gif",
@@ -594,7 +594,7 @@
    "desc": "고글 · 주근깨 · 활달",
    "bones": 32,
    "slots": 32,
-   "face_gain": "2.47×",
+   "face_gain": "3× 두부 (Lap +9.1%)",
    "base": "chars/ch091_mecha",
    "thumb": "chars/ch091_mecha/media/closeup_setup.webp",
    "gif": "chars/ch091_mecha/idle.gif",
@@ -741,7 +741,7 @@
    "desc": "선글라스 · 핑크 브레이드",
    "bones": 32,
    "slots": 33,
-   "face_gain": "2.57×",
+   "face_gain": "3× 두부 (Lap +12.4%)",
    "base": "chars/n091_tala",
    "thumb": "chars/n091_tala/media/closeup_setup.webp",
    "gif": "chars/n091_tala/idle.gif",
@@ -888,7 +888,7 @@
    "desc": "퍼플 탑햇 · 땋은 머리",
    "bones": 32,
    "slots": 32,
-   "face_gain": "2.53×",
+   "face_gain": "3× 두부 (Lap +5.7%)",
    "base": "chars/n150_eugenia",
    "thumb": "chars/n150_eugenia/media/closeup_setup.webp",
    "gif": "chars/n150_eugenia/idle.gif",
@@ -1035,7 +1035,7 @@
    "desc": "안경 · 붉은 눈동자",
    "bones": 32,
    "slots": 34,
-   "face_gain": "2.66×",
+   "face_gain": "3× 두부 (Lap +17.4%)",
    "base": "chars/ch068_camille",
    "thumb": "chars/ch068_camille/media/closeup_setup.webp",
    "gif": "chars/ch068_camille/idle.gif",
@@ -1179,28 +1179,28 @@
  ],
  "sheets": [
   {
-   "id": "compare_all8",
-   "file": "sheets/overnight_compare_all8.jpg",
-   "title": "8캐릭터 전체 쇼케이스 (전신 + 2.5D 회전 + 표정 6종)",
-   "desc": "1536×2048 전신 렌더와 768×768 WebGL GPU 직렌더 클로즈업 통합 시트"
+   "id": "v2_vs_v3_all8",
+   "file": "sheets/v2_vs_v3_all8.jpg",
+   "title": "V2 vs V3 400% 두부 계단현상 제거 비교 (전체 8종)",
+   "desc": "V2(408px 원판 2× 업스케일) vs V3(1536×1536 네이티브 두부 분리 + WebGL MSAA/SSAA) 눈·턱선 400% 확대 비교"
   },
   {
-   "id": "eyebrow_2x",
-   "file": "sheets/overnight_eyebrow_2x_check.jpg",
-   "title": "눈썹·눈 2× 고해상도 클로즈업 검수",
-   "desc": "원본 vs 2× setup · 깜빡임(눈썹 유지) · happy · pain · charm 비교"
+   "id": "v3_compare_all8",
+   "file": "sheets/v3_compare_all8.jpg",
+   "title": "V3 8캐릭터 전체 쇼케이스 (전신 + 2.5D 회전 + 표정)",
+   "desc": "바디 2× + 두부/표정 3× 네이티브 혼합 아틀라스 WebGL MSAA/SSAA 캡처"
   },
   {
-   "id": "gaze_4way",
-   "file": "sheets/gaze_4way_all8.jpg",
-   "title": "상하좌우 동공 시선 + 2.5D 고개 회전 동기화",
-   "desc": "외전/내전 비대칭 안구 이동 + 상안검/눈썹 추종 + 좌우 20° / 상하 10°"
+   "id": "v3_gaze_4way",
+   "file": "sheets/v3_gaze_4way_all8.jpg",
+   "title": "V3 상하좌우 동공 시선 + 2.5D 피치",
+   "desc": "3× 네이티브 홍채 + 64-pt 고정밀 클리핑 시선 추적"
   },
   {
    "id": "unity_vs_spine",
    "file": "sheets/overnight_unity_vs_spine.jpg",
    "title": "Spine 4.3 WebGL vs Unity 6000.3.29f1 URP 비교",
-   "desc": "n001 · n226 · ch006 양 엔진 동일 32본/2× 텍스처 1536×2048 렌더 검증"
+   "desc": "동일 32본/차등 tex_scale 호환 1536×2048 URP 렌더 검증"
   }
  ],
  "anims": [
