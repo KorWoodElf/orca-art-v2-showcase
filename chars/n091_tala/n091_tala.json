@@ -91,7 +91,7 @@
    "name": "nose_25d",
    "parent": "head",
    "x": -4.0,
-   "y": 44.85
+   "y": 44.2
   },
   {
    "name": "mouth_25d",
@@ -322,6 +322,11 @@
    "attachment": "irides-r"
   },
   {
+   "name": "eyelid_rim-r",
+   "bone": "eyes_25d",
+   "attachment": "eyelid_rim-r"
+  },
+  {
    "name": "clip_eye_l",
    "bone": "eye_aperture",
    "attachment": "clip_eye_l"
@@ -330,6 +335,11 @@
    "name": "irides-l",
    "bone": "eye_gaze_l",
    "attachment": "irides-l"
+  },
+  {
+   "name": "eyelid_rim-l",
+   "bone": "eyes_25d",
+   "attachment": "eyelid_rim-l"
   },
   {
    "name": "eyelash-r",
@@ -347,7 +357,7 @@
   },
   {
    "name": "expr_upper_open",
-   "bone": "eyes_25d"
+   "bone": "lid_follow"
   },
   {
    "name": "expr_upper_closed",
@@ -355,6 +365,10 @@
   },
   {
    "name": "expr_brow",
+   "bone": "brow_follow"
+  },
+  {
+   "name": "expr_blush",
    "bone": "eyes_25d"
   },
   {
@@ -371,10 +385,6 @@
    "name": "objects",
    "bone": "head",
    "attachment": "objects"
-  },
-  {
-   "name": "expr_blush",
-   "bone": "eyes_25d"
   },
   {
    "name": "expr_sweat",
@@ -24730,9 +24740,9 @@
       "type": "region",
       "path": "nose",
       "x": 0.0,
-      "y": 5.55,
+      "y": 5.7,
       "width": 54,
-      "height": 111,
+      "height": 114,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      }
@@ -24801,80 +24811,84 @@
      "clip_eye_r": {
       "type": "clipping",
       "end": "irides-r",
-      "vertexCount": 36,
+      "vertexCount": 38,
       "vertices": [
-       -46.67,
+       -47.67,
+       27.0,
+       -41.0,
+       27.0,
+       -40.67,
+       26.67,
+       -38.0,
+       26.67,
+       -37.67,
+       26.33,
+       -34.67,
        26.0,
-       -42.0,
-       26.0,
-       -41.67,
-       25.67,
-       -39.0,
-       25.67,
+       -31.0,
+       24.67,
+       -25.67,
+       21.0,
+       -24.0,
+       19.33,
+       -21.0,
+       15.0,
+       -21.33,
+       10.67,
+       -23.33,
+       7.33,
+       -25.33,
+       5.67,
+       -28.67,
+       4.67,
+       -30.67,
+       4.67,
+       -31.0,
+       4.33,
+       -32.67,
+       4.33,
+       -35.0,
+       3.67,
+       -38.33,
+       3.67,
        -38.67,
-       25.33,
-       -35.67,
-       25.0,
-       -32.0,
-       23.67,
-       -26.67,
-       20.0,
-       -25.0,
-       18.33,
-       -22.0,
-       14.0,
-       -22.33,
-       11.67,
-       -24.33,
-       8.33,
-       -26.33,
-       6.67,
-       -29.67,
-       5.67,
-       -31.67,
-       5.67,
-       -32.0,
-       5.33,
-       -33.67,
-       5.33,
-       -36.0,
-       4.67,
-       -39.33,
-       4.67,
-       -39.67,
-       4.33,
-       -45.33,
-       4.33,
-       -48.0,
-       5.33,
-       -51.33,
-       6.0,
-       -52.33,
-       7.0,
-       -52.67,
-       7.0,
-       -53.0,
-       7.0,
-       -55.0,
-       8.33,
-       -58.33,
-       11.33,
-       -59.67,
-       12.0,
-       -61.67,
-       14.0,
-       -62.67,
-       16.0,
-       -62.33,
-       18.33,
-       -57.33,
-       22.67,
-       -54.67,
-       24.0,
-       -51.0,
-       25.33,
+       3.33,
+       -46.33,
+       3.33,
        -49.0,
-       25.33
+       4.33,
+       -52.33,
+       5.0,
+       -53.33,
+       6.0,
+       -53.67,
+       6.0,
+       -54.0,
+       6.0,
+       -56.0,
+       7.33,
+       -59.33,
+       10.33,
+       -60.67,
+       11.0,
+       -62.67,
+       13.0,
+       -63.67,
+       15.0,
+       -63.67,
+       18.67,
+       -63.33,
+       19.0,
+       -63.33,
+       19.33,
+       -58.33,
+       23.67,
+       -55.67,
+       25.0,
+       -52.0,
+       26.33,
+       -50.0,
+       26.33
       ]
      }
     },
@@ -24890,122 +24904,90 @@
       "scaleY": 0.33333
      }
     },
+    "eyelid_rim-r": {
+     "eyelid_rim-r": {
+      "type": "region",
+      "path": "eyelid_rim-r",
+      "x": -41.0,
+      "y": -1.0,
+      "width": 159,
+      "height": 108,
+      "scaleX": 0.33333,
+      "scaleY": 0.33333
+     }
+    },
     "clip_eye_l": {
      "clip_eye_l": {
       "type": "clipping",
       "end": "irides-l",
-      "vertexCount": 55,
+      "vertexCount": 33,
       "vertices": [
-       44.33,
-       27.0,
-       49.67,
-       26.33,
-       50.0,
-       26.0,
-       53.67,
-       25.0,
-       54.67,
-       24.33,
-       55.0,
-       24.33,
-       55.33,
-       24.33,
-       60.33,
-       21.33,
-       61.33,
-       20.0,
-       61.33,
-       17.67,
-       60.33,
-       16.0,
-       52.33,
-       8.33,
-       50.67,
-       7.33,
-       50.33,
-       7.33,
-       50.0,
-       7.33,
-       49.67,
-       7.0,
-       49.33,
-       6.67,
-       49.0,
-       6.67,
-       48.67,
-       6.67,
-       46.33,
-       5.67,
-       43.67,
-       5.67,
        43.33,
-       5.33,
-       37.67,
-       5.33,
-       37.33,
-       5.67,
-       33.0,
-       6.0,
-       32.67,
-       6.33,
-       31.33,
-       6.33,
-       31.0,
-       6.67,
-       29.67,
-       6.67,
-       29.33,
-       7.0,
+       28.0,
+       49.0,
        27.67,
-       7.33,
-       25.0,
-       9.0,
-       22.0,
-       12.0,
-       22.0,
-       12.33,
-       22.0,
-       12.67,
-       21.67,
-       13.0,
-       21.67,
-       14.67,
-       22.67,
+       54.67,
+       26.0,
+       58.33,
+       24.33,
+       61.33,
+       22.33,
+       62.33,
+       21.0,
+       62.33,
+       16.67,
+       62.0,
+       16.33,
+       62.0,
        16.0,
-       23.0,
-       17.0,
-       24.0,
-       18.0,
-       24.0,
-       18.33,
-       28.67,
-       22.67,
-       29.67,
-       23.0,
+       53.33,
+       7.33,
+       51.67,
+       6.33,
+       51.33,
+       6.33,
+       51.0,
+       6.33,
+       50.67,
+       6.0,
+       50.33,
+       5.67,
+       47.33,
+       4.67,
+       36.67,
+       4.33,
+       36.33,
+       4.67,
        32.0,
-       24.67,
-       32.33,
-       24.67,
-       32.67,
-       24.67,
-       33.67,
-       25.33,
-       34.0,
-       25.33,
-       34.33,
-       25.33,
-       35.67,
-       26.0,
-       37.0,
-       26.0,
-       37.33,
-       26.33,
-       38.67,
-       26.33,
-       39.0,
+       5.0,
        26.67,
-       44.0,
-       26.67
+       6.33,
+       24.0,
+       8.0,
+       21.0,
+       11.0,
+       20.67,
+       12.0,
+       20.67,
+       15.67,
+       21.0,
+       16.0,
+       21.0,
+       16.33,
+       23.0,
+       19.33,
+       27.67,
+       23.67,
+       31.0,
+       25.67,
+       34.67,
+       27.0,
+       36.0,
+       27.0,
+       38.0,
+       27.67,
+       43.0,
+       27.67
       ]
      }
     },
@@ -25021,14 +25003,26 @@
       "scaleY": 0.33333
      }
     },
+    "eyelid_rim-l": {
+     "eyelid_rim-l": {
+      "type": "region",
+      "path": "eyelid_rim-l",
+      "x": 41.5,
+      "y": -0.5,
+      "width": 162,
+      "height": 105,
+      "scaleX": 0.33333,
+      "scaleY": 0.33333
+     }
+    },
     "eyelash-r": {
      "eyelash-r": {
       "type": "region",
       "path": "eyelash-r",
       "x": -46.0,
-      "y": 0.5,
+      "y": 0.0,
       "width": 183,
-      "height": 105,
+      "height": 108,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      }
@@ -25038,9 +25032,9 @@
       "type": "region",
       "path": "eyelash-l",
       "x": 45.0,
-      "y": 2.0,
+      "y": 1.5,
       "width": 183,
-      "height": 108,
+      "height": 111,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      }
@@ -27978,10 +27972,10 @@
      "lid_closed": {
       "type": "region",
       "path": "expr/lid_closed",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      }
@@ -27990,60 +27984,60 @@
      "brow_happy": {
       "type": "region",
       "path": "expr/brow_happy",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_shout": {
       "type": "region",
       "path": "expr/brow_shout",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_pain": {
       "type": "region",
       "path": "expr/brow_pain",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_fluster": {
       "type": "region",
       "path": "expr/brow_fluster",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_charm": {
       "type": "region",
       "path": "expr/brow_charm",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_sharp": {
       "type": "region",
       "path": "expr/brow_sharp",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      }
@@ -28052,60 +28046,60 @@
      "brow_lash_happy": {
       "type": "region",
       "path": "expr/brow_lash_happy",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_lash_shout": {
       "type": "region",
       "path": "expr/brow_lash_shout",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_lash_pain": {
       "type": "region",
       "path": "expr/brow_lash_pain",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_lash_fluster": {
       "type": "region",
       "path": "expr/brow_lash_fluster",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_lash_charm": {
       "type": "region",
       "path": "expr/brow_lash_charm",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "brow_lash_sharp": {
       "type": "region",
       "path": "expr/brow_lash_sharp",
-      "x": 0.5,
-      "y": 9.5,
-      "width": 516,
-      "height": 261,
+      "x": -0.5,
+      "y": 15.5,
+      "width": 528,
+      "height": 201,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      }
@@ -28114,70 +28108,70 @@
      "m_smile": {
       "type": "region",
       "path": "expr/m_smile",
-      "x": 1.0,
-      "y": -12.5,
-      "width": 288,
-      "height": 210,
+      "x": 0.0,
+      "y": -9.0,
+      "width": 252,
+      "height": 129,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "m_shout": {
       "type": "region",
       "path": "expr/m_shout",
-      "x": 1.0,
-      "y": -12.5,
-      "width": 288,
-      "height": 210,
+      "x": 0.0,
+      "y": -9.0,
+      "width": 252,
+      "height": 129,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "m_pain": {
       "type": "region",
       "path": "expr/m_pain",
-      "x": 1.0,
-      "y": -12.5,
-      "width": 288,
-      "height": 210,
+      "x": 0.0,
+      "y": -9.0,
+      "width": 252,
+      "height": 129,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "m_fluster": {
       "type": "region",
       "path": "expr/m_fluster",
-      "x": 1.0,
-      "y": -12.5,
-      "width": 288,
-      "height": 210,
+      "x": 0.0,
+      "y": -9.0,
+      "width": 252,
+      "height": 129,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "m_charm": {
       "type": "region",
       "path": "expr/m_charm",
-      "x": 1.0,
-      "y": -12.5,
-      "width": 288,
-      "height": 210,
-      "scaleX": 0.33333,
-      "scaleY": 0.33333
-     },
-     "m_talk": {
-      "type": "region",
-      "path": "expr/m_talk",
-      "x": 1.0,
-      "y": -12.5,
-      "width": 288,
-      "height": 210,
+      "x": 0.0,
+      "y": -9.0,
+      "width": 252,
+      "height": 129,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "m_closed": {
       "type": "region",
       "path": "expr/m_closed",
-      "x": 1.0,
-      "y": -12.5,
-      "width": 288,
-      "height": 210,
+      "x": 0.0,
+      "y": -9.0,
+      "width": 252,
+      "height": 129,
+      "scaleX": 0.33333,
+      "scaleY": 0.33333
+     },
+     "m_talk": {
+      "type": "region",
+      "path": "expr/m_talk",
+      "x": 0.0,
+      "y": -9.0,
+      "width": 252,
+      "height": 129,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      }
@@ -28186,40 +28180,40 @@
      "blush_happy": {
       "type": "region",
       "path": "expr/blush_happy",
-      "x": 1.5,
-      "y": -27.0,
-      "width": 402,
-      "height": 78,
+      "x": 2.0,
+      "y": -33.5,
+      "width": 387,
+      "height": 105,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "blush_fluster": {
       "type": "region",
       "path": "expr/blush_fluster",
-      "x": 1.5,
-      "y": -27.0,
-      "width": 402,
-      "height": 78,
+      "x": 2.0,
+      "y": -33.5,
+      "width": 387,
+      "height": 105,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "blush_charm": {
       "type": "region",
       "path": "expr/blush_charm",
-      "x": 1.5,
-      "y": -27.0,
-      "width": 402,
-      "height": 78,
+      "x": 2.0,
+      "y": -33.5,
+      "width": 387,
+      "height": 105,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      },
      "o_blush": {
       "type": "region",
       "path": "expr/o_blush",
-      "x": 1.5,
-      "y": -27.0,
-      "width": 402,
-      "height": 78,
+      "x": 2.0,
+      "y": -33.5,
+      "width": 387,
+      "height": 105,
       "scaleX": 0.33333,
       "scaleY": 0.33333
      }
@@ -28378,8 +28372,8 @@
       },
       {
        "time": 2.3,
-       "x": 4.03,
-       "y": 0.73
+       "x": 3.78,
+       "y": 0.69
       },
       {
        "time": 3.2,
@@ -28397,8 +28391,8 @@
       },
       {
        "time": 0.55,
-       "x": -4.03,
-       "y": 0.88
+       "x": -3.83,
+       "y": 0.84
       },
       {
        "time": 0.8,
@@ -28617,6 +28611,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
@@ -29168,6 +29194,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
@@ -29776,12 +29834,12 @@
       {
        "time": 0.8,
        "x": 1.0,
-       "y": 1.1233
+       "y": 1.1269
       },
       {
        "time": 2.4,
        "x": 1.0,
-       "y": 1.1233
+       "y": 1.1269
       },
       {
        "time": 3.2,
@@ -29864,12 +29922,12 @@
       {
        "time": 0.8,
        "x": 0.0,
-       "y": 5.33
+       "y": 4.67
       },
       {
        "time": 2.4,
        "x": 0.0,
-       "y": 5.33
+       "y": 4.67
       },
       {
        "time": 3.2,
@@ -29886,12 +29944,12 @@
       {
        "time": 0.8,
        "x": 1.0,
-       "y": 0.947
+       "y": 0.953
       },
       {
        "time": 2.4,
        "x": 1.0,
-       "y": 0.947
+       "y": 0.953
       },
       {
        "time": 3.2,
@@ -29910,12 +29968,12 @@
       {
        "time": 0.8,
        "x": 0.0,
-       "y": 5.33
+       "y": 4.67
       },
       {
        "time": 2.4,
        "x": 0.0,
-       "y": 5.33
+       "y": 4.67
       },
       {
        "time": 3.2,
@@ -29932,12 +29990,12 @@
       {
        "time": 0.8,
        "x": 1.0,
-       "y": 0.947
+       "y": 0.953
       },
       {
        "time": 2.4,
        "x": 1.0,
-       "y": 0.947
+       "y": 0.953
       },
       {
        "time": 3.2,
@@ -29977,6 +30035,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
@@ -30521,12 +30611,12 @@
       {
        "time": 0.8,
        "x": 1.0,
-       "y": 0.9496
+       "y": 0.9481
       },
       {
        "time": 2.4,
        "x": 1.0,
-       "y": 0.9496
+       "y": 0.9481
       },
       {
        "time": 3.2,
@@ -30722,6 +30812,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
@@ -31470,6 +31592,38 @@
       }
      ]
     },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
+      }
+     ]
+    },
     "irides-r": {
      "attachment": [
       {
@@ -32215,6 +32369,38 @@
       }
      ]
     },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
+      }
+     ]
+    },
     "irides-r": {
      "attachment": [
       {
@@ -32882,12 +33068,12 @@
       {
        "time": 0.6,
        "x": 1.0,
-       "y": 1.1233
+       "y": 1.1269
       },
       {
        "time": 1.2,
        "x": 1.0,
-       "y": 0.9496
+       "y": 0.9481
       },
       {
        "time": 1.8,
@@ -33006,7 +33192,7 @@
       {
        "time": 0.6,
        "x": 0.0,
-       "y": 5.33
+       "y": 4.67
       },
       {
        "time": 1.2,
@@ -33038,7 +33224,7 @@
       {
        "time": 0.6,
        "x": 1.0,
-       "y": 0.947
+       "y": 0.953
       },
       {
        "time": 1.2,
@@ -33072,7 +33258,7 @@
       {
        "time": 0.6,
        "x": 0.0,
-       "y": 5.33
+       "y": 4.67
       },
       {
        "time": 1.2,
@@ -33104,7 +33290,7 @@
       {
        "time": 0.6,
        "x": 1.0,
-       "y": 0.947
+       "y": 0.953
       },
       {
        "time": 1.2,
@@ -33159,6 +33345,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
@@ -33808,6 +34026,38 @@
       }
      ]
     },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
+      }
+     ]
+    },
     "irides-r": {
      "attachment": [
       {
@@ -34454,6 +34704,38 @@
       }
      ]
     },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
+      }
+     ]
+    },
     "irides-r": {
      "attachment": [
       {
@@ -34694,7 +34976,7 @@
       {
        "time": 0.8,
        "x": 0.0,
-       "y": 4.53
+       "y": 3.97
       },
       {
        "time": 1.6,
@@ -34721,7 +35003,7 @@
       {
        "time": 0.8,
        "x": 1.0,
-       "y": 0.955
+       "y": 0.96
       },
       {
        "time": 1.6,
@@ -34750,7 +35032,7 @@
       {
        "time": 0.8,
        "x": 0.0,
-       "y": 4.53
+       "y": 3.97
       },
       {
        "time": 1.6,
@@ -34777,7 +35059,7 @@
       {
        "time": 0.8,
        "x": 1.0,
-       "y": 0.955
+       "y": 0.96
       },
       {
        "time": 1.6,
@@ -35005,7 +35287,7 @@
       {
        "time": 0.8,
        "x": 1.0,
-       "y": 1.1233
+       "y": 1.1181
       },
       {
        "time": 1.6,
@@ -35015,7 +35297,7 @@
       {
        "time": 2.4,
        "x": 1.0,
-       "y": 0.9496
+       "y": 0.9481
       },
       {
        "time": 3.2,
@@ -35032,7 +35314,7 @@
       },
       {
        "time": 0.8,
-       "y": 2.2
+       "y": 2.05
       },
       {
        "time": 1.6,
@@ -35056,7 +35338,7 @@
       },
       {
        "time": 0.8,
-       "y": 2.0
+       "y": 1.82
       },
       {
        "time": 1.6,
@@ -35147,6 +35429,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
@@ -35653,6 +35967,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
@@ -36202,6 +36548,38 @@
       }
      ]
     },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
+      }
+     ]
+    },
     "irides-r": {
      "attachment": [
       {
@@ -36745,6 +37123,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
@@ -37294,6 +37704,38 @@
       }
      ]
     },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
+      }
+     ]
+    },
     "irides-r": {
      "attachment": [
       {
@@ -37840,6 +38282,38 @@
       }
      ]
     },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
+      }
+     ]
+    },
     "irides-r": {
      "attachment": [
       {
@@ -38375,6 +38849,38 @@
       {
        "time": 1.64,
        "name": "eyewhite-l"
+      }
+     ]
+    },
+    "eyelid_rim-r": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-r"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-r"
+      }
+     ]
+    },
+    "eyelid_rim-l": {
+     "attachment": [
+      {
+       "time": 0.0,
+       "name": "eyelid_rim-l"
+      },
+      {
+       "time": 1.48,
+       "name": null
+      },
+      {
+       "time": 1.64,
+       "name": "eyelid_rim-l"
       }
      ]
     },
