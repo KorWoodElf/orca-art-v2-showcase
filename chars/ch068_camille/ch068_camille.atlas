@@ -35,102 +35,75 @@ earwear
 footwear
   bounds: 3341,1878,356,524
   rotate: 90
-expr/brow_lash_shout
-  bounds: 2290,390,444,129
-  rotate: 90
-expr/brow_lash_happy
-  bounds: 1699,1775,444,117
-expr/brow_lash_pain
-  bounds: 2290,837,444,117
-  rotate: 90
-expr/brow_lash_charm
-  bounds: 2290,1284,444,117
-  rotate: 90
-expr/brow_lash_sharp
-  bounds: 3868,1878,444,117
-  rotate: 90
-expr/brow_lash_fluster
-  bounds: 3341,2237,441,120
 expr/blush_happy
-  bounds: 3785,2325,435,111
-  rotate: 90
+  bounds: 1699,1775,435,111
 expr/blush_fluster
-  bounds: 3341,2360,435,111
+  bounds: 2290,390,435,111
+  rotate: 90
 expr/blush_charm
-  bounds: 3341,2474,435,111
+  bounds: 2290,828,435,111
+  rotate: 90
 expr/o_blush
-  bounds: 3341,2588,435,111
-expr/lid_closed
-  bounds: 3988,1878,429,102
-  rotate: 90
-expr/brow_shout
-  bounds: 3341,2702,423,135
-expr/brow_sharp
-  bounds: 3899,2325,408,129
-  rotate: 90
-expr/brow_fluster
-  bounds: 864,3079,396,90
-expr/brow_happy
-  bounds: 1263,3079,393,90
-expr/brow_pain
-  bounds: 1659,3079,393,90
-expr/brow_charm
-  bounds: 3899,2736,393,90
+  bounds: 2290,1266,435,111
   rotate: 90
 neck
-  bounds: 3300,2840,270,320
+  bounds: 3341,2237,270,320
+  rotate: 90
 expr/m_smile
-  bounds: 3573,2840,234,144
+  bounds: 3868,1878,234,144
+  rotate: 90
 expr/m_shout
-  bounds: 3573,2987,234,144
+  bounds: 3868,2115,234,144
+  rotate: 90
 expr/m_pain
-  bounds: 3810,3132,234,144
+  bounds: 3664,2237,234,144
+  rotate: 90
 expr/m_fluster
-  bounds: 3573,3134,234,144
+  bounds: 3811,2352,234,144
 expr/m_charm
-  bounds: 3810,3279,234,144
+  bounds: 3664,2474,234,144
+  rotate: 90
 expr/m_closed
-  bounds: 3341,3163,234,144
-  rotate: 90
+  bounds: 3811,2499,234,144
 expr/m_talk
-  bounds: 3488,3281,234,144
+  bounds: 3811,2646,234,144
 ears-l
-  bounds: 2146,1775,114,210
-  rotate: 90
-eyelash-r
-  bounds: 3992,2736,201,93
+  bounds: 2137,1775,114,210
   rotate: 90
 ears-r
-  bounds: 3725,3426,150,198
+  bounds: 3341,2510,150,198
   rotate: 90
-eyelash-l
-  bounds: 3992,2940,189,102
+eyelash-r
+  bounds: 2381,1,192,84
   rotate: 90
 eyebrow-l
-  bounds: 2381,1,189,84
+  bounds: 2350,1704,189,84
   rotate: 90
 mouth
-  bounds: 2055,3079,174,90
+  bounds: 864,3079,174,90
 eyelid_rim-r
-  bounds: 2410,837,171,57
+  bounds: 2404,196,174,57
   rotate: 90
 eyelid_rim-l
-  bounds: 4031,2310,168,63
+  bounds: 2404,373,171,60
   rotate: 90
+eyelash-l
+  bounds: 1041,3079,159,108
 eyewhite-l
   bounds: 4012,930,159,81
   rotate: 90
 eyewhite-r
-  bounds: 2359,1731,159,72
+  bounds: 4015,1092,159,72
   rotate: 90
 nose
-  bounds: 3725,3281,60,144
+  bounds: 2404,547,60,144
 eyebrow-r
-  bounds: 3341,3400,138,66
-irides-l
-  bounds: 3926,3426,132,114
-irides-r
-  bounds: 3926,3543,132,108
-expr/o_sweat
-  bounds: 2232,3079,66,102
+  bounds: 4015,1254,138,66
   rotate: 90
+irides-l
+  bounds: 3542,2510,132,114
+  rotate: 90
+irides-r
+  bounds: 1203,3079,132,108
+expr/o_sweat
+  bounds: 1338,3079,66,102
