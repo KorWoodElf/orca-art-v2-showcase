@@ -36,71 +36,71 @@ expr/o_blush
   bounds: 1090,2566,411,111
 expr/lid_closed
   bounds: 1090,2680,384,117
-expr/brow_lash_fluster
-  bounds: 1105,3909,390,114
-expr/brow_lash_charm
-  bounds: 1498,3909,390,114
 expr/brow_lash_happy
-  bounds: 1594,3731,387,114
-expr/brow_shout
-  bounds: 1891,3848,366,120
-expr/brow_pain
-  bounds: 1891,3971,366,120
-expr/brow_sharp
-  bounds: 2781,1,366,120
-expr/brow_fluster
-  bounds: 3150,1,360,120
-expr/brow_charm
-  bounds: 3513,1,360,120
+  bounds: 1105,3909,384,114
+expr/brow_lash_fluster
+  bounds: 1492,3909,384,114
+expr/brow_lash_charm
+  bounds: 1594,3731,384,114
 expr/brow_lash_pain
-  bounds: 2781,124,378,114
+  bounds: 1879,3848,384,108
+expr/brow_shout
+  bounds: 1879,3959,363,114
+expr/brow_pain
+  bounds: 2245,3959,363,114
+expr/brow_sharp
+  bounds: 2781,1,363,114
+expr/brow_fluster
+  bounds: 3147,1,357,114
 expr/m_smile
-  bounds: 3162,124,243,159
+  bounds: 3507,1,243,159
 expr/m_shout
-  bounds: 2781,241,243,159
+  bounds: 3753,1,243,159
 expr/m_pain
-  bounds: 3408,124,243,159
+  bounds: 2781,118,243,159
 expr/m_fluster
-  bounds: 3654,124,243,159
+  bounds: 3027,118,243,159
 expr/m_charm
-  bounds: 3027,286,243,159
+  bounds: 3273,163,243,159
 expr/m_closed
-  bounds: 2781,403,243,159
+  bounds: 2781,280,243,159
 expr/m_talk
-  bounds: 3273,286,243,159
+  bounds: 3027,280,243,159
 expr/brow_lash_shout
-  bounds: 3519,286,378,99
+  bounds: 3519,163,384,99
 expr/brow_lash_sharp
-  bounds: 3519,388,378,99
-expr/brow_happy
-  bounds: 1897,2137,357,78
+  bounds: 3519,265,384,99
+expr/brow_charm
+  bounds: 1105,4026,348,69
 ears-l
-  bounds: 3900,1,126,186
+  bounds: 3906,163,126,186
+expr/brow_happy
+  bounds: 1456,4026,348,66
 mouth
-  bounds: 3900,190,186,123
+  bounds: 3906,352,186,123
 ears-r
-  bounds: 3900,316,126,180
+  bounds: 3273,325,126,180
 eyelash-l
-  bounds: 3027,448,198,105
+  bounds: 2781,442,198,105
 eyelash-r
-  bounds: 3228,448,195,102
+  bounds: 2982,442,195,102
 irides-l
-  bounds: 3426,490,126,126
+  bounds: 3402,367,126,126
 irides-r
-  bounds: 3228,553,126,123
+  bounds: 3531,367,126,123
 eyewhite-r
-  bounds: 3027,556,147,87
+  bounds: 1897,2137,147,87
 eyewhite-l
-  bounds: 2781,565,144,87
+  bounds: 3660,367,144,87
 eyelid_rim-l
-  bounds: 1105,4026,147,66
+  bounds: 3660,457,147,66
 eyelid_rim-r
-  bounds: 1255,4026,144,66
+  bounds: 3402,496,144,66
 eyebrow-l
   bounds: 1594,3848,150,60
 eyebrow-r
-  bounds: 1747,3848,141,54
+  bounds: 3180,508,141,54
 expr/o_sweat
-  bounds: 3357,553,69,99
+  bounds: 3324,508,69,99
 nose
-  bounds: 3177,556,48,123
+  bounds: 1504,2224,48,123

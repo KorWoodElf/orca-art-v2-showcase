@@ -32,38 +32,38 @@ expr/blush_fluster
   bounds: 902,1633,438,150
 expr/o_blush
   bounds: 688,3792,438,150
-expr/brow_lash_happy
-  bounds: 688,3945,444,78
-expr/brow_lash_charm
-  bounds: 1129,3792,435,78
-expr/brow_lash_shout
-  bounds: 1135,3873,432,78
-expr/brow_lash_fluster
-  bounds: 1567,3792,432,78
 expr/brow_lash_pain
-  bounds: 1588,3655,429,78
+  bounds: 688,3945,426,84
+expr/brow_lash_fluster
+  bounds: 1117,3945,426,84
+expr/brow_lash_happy
+  bounds: 1129,3792,432,78
+expr/brow_lash_shout
+  bounds: 1546,3873,429,78
+expr/brow_lash_charm
+  bounds: 1564,3792,426,78
 expr/brow_lash_sharp
-  bounds: 1135,3954,420,78
+  bounds: 1588,3655,423,78
 expr/brow_happy
-  bounds: 1558,3954,399,78
+  bounds: 1546,3954,393,78
 expr/brow_shout
-  bounds: 1570,3873,399,78
+  bounds: 1942,3954,393,78
 expr/brow_pain
-  bounds: 1960,3954,399,78
+  bounds: 1978,3873,393,78
 expr/brow_fluster
-  bounds: 1972,3873,399,78
+  bounds: 1993,3736,393,78
 expr/brow_charm
-  bounds: 2002,3736,399,78
+  bounds: 2014,3655,393,78
 expr/brow_sharp
-  bounds: 2020,3655,399,78
+  bounds: 2338,3954,393,78
 expr/lid_closed
   bounds: 1,4035,435,60
 ears-l
-  bounds: 1379,2899,138,186
+  bounds: 2389,3736,138,186
 ears-r
-  bounds: 2374,3817,132,189
+  bounds: 1379,2899,132,189
 expr/m_smile
-  bounds: 1379,3088,192,120
+  bounds: 1379,3091,192,120
 expr/m_shout
   bounds: 1734,1174,192,120
 expr/m_pain
@@ -79,7 +79,7 @@ expr/m_talk
 eyelash-r
   bounds: 391,2961,201,96
 eyelash-l
-  bounds: 2404,3736,192,78
+  bounds: 595,2961,192,78
 irides-l
   bounds: 391,3060,129,111
 eyebrow-r
@@ -87,18 +87,18 @@ eyebrow-r
 irides-r
   bounds: 523,3060,129,108
 eyewhite-l
-  bounds: 902,1786,159,72
+  bounds: 1129,3873,159,72
 eyewhite-r
-  bounds: 1064,1786,156,72
+  bounds: 1291,3873,156,72
 eyebrow-l
-  bounds: 2362,4009,138,78
+  bounds: 556,3171,138,78
 eyelid_rim-l
-  bounds: 1734,1420,171,57
+  bounds: 1379,3214,171,57
 eyelid_rim-r
-  bounds: 1908,1420,168,57
+  bounds: 1734,1420,168,57
 expr/o_sweat
-  bounds: 595,2961,66,99
+  bounds: 1514,2899,66,99
 nose
-  bounds: 1520,2899,48,132
+  bounds: 790,2961,48,132
 mouth
   bounds: 1588,3736,120,45
