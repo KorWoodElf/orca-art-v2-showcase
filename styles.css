@@ -179,3 +179,29 @@ html, body {
   touch-action: pan-x pan-y pinch-zoom;
 }
 .lb-body img { max-width: 100%; max-height: 100%; border-radius: 8px; background: var(--cream); object-fit: contain; }
+
+
+.lookat-btn.active { background: rgba(70, 210, 145, 0.20) !important; border-color: #46d291 !important; color: #b8ffdc !important; }
+.player-wrap { position: relative; }
+.lookat-layer {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none;
+  border-radius: 10px; overflow: hidden;
+}
+.lookat-layer.interactive { pointer-events: auto; touch-action: none; cursor: crosshair; }
+.lookat-reticle {
+  position: absolute; width: 28px; height: 28px; margin: -14px 0 0 -14px;
+  border: 2px solid #4c7dff; border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(76, 125, 255, 0.22);
+  background: rgba(76, 125, 255, 0.14);
+  pointer-events: none; transition: opacity 0.15s;
+}
+.lookat-reticle::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 6px;
+  margin: -3px 0 0 -3px; border-radius: 50%; background: #2656e8;
+}
+.lookat-hud {
+  position: absolute; left: 10px; bottom: 10px; z-index: 7; pointer-events: none;
+  background: rgba(15, 17, 23, 0.78); color: #dce6ff; font-size: 11px;
+  padding: 5px 9px; border-radius: 8px; backdrop-filter: blur(6px);
+  border: 1px solid rgba(124, 156, 255, 0.35);
+}

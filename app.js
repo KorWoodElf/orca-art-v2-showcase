@@ -271,4 +271,259 @@ function bindLightbox() {
   });
 }
 
+
+// V3 눈 형태(SDF) + 동공 보호 실시간 3D Look-At 컨트롤러
+let lookAtOn = true;
+let lookGoal = { nx: 0, ny: 0 };
+let lookCur = { nx: 0, ny: 0 };
+let lookActivePointer = false;
+
+function evalEnvRadiusJS(env, ux, uy) {
+  const rays = (env && env.rays) ? env.rays : new Array(16).fill(4.5);
+  let ang = Math.atan2(uy, ux);
+  if (ang < 0) ang += Math.PI * 2;
+  const idxF = (ang / (Math.PI * 2)) * 16.0;
+  const i0 = Math.floor(idxF) % 16;
+  const i1 = (i0 + 1) % 16;
+  const t = idxF - Math.floor(idxF);
+  return rays[i0] * (1.0 - t) + rays[i1] * t;
+}
+
+function evalCurveYJS(env, dx) {
+  const xs = (env && env.curve_dx) ? env.curve_dx : [];
+  const ys = (env && env.curve_dy) ? env.curve_dy : [];
+  if (!xs.length || xs.length !== ys.length) return 0.0;
+  if (dx <= xs[0]) return ys[0];
+  if (dx >= xs[xs.length - 1]) return ys[ys.length - 1];
+  for (let i = 0; i < xs.length - 1; i++) {
+    if (dx >= xs[i] && dx <= xs[i + 1]) {
+      const span = Math.max(1e-5, xs[i + 1] - xs[i]);
+      const t = (dx - xs[i]) / span;
+      return ys[i] * (1.0 - t) + ys[i + 1] * t;
+    }
+  }
+  return 0.0;
+}
+
+function solveBinocularLookatJS(tnx, tny, lk) {
+  if (!lk || !lk.env || !lk.env.r || !lk.env.l) return null;
+  const mag = Math.min(1.0, Math.hypot(tnx, tny));
+  if (mag < 1e-4) {
+    return { dx_r: 0, dy_r: 0, dx_l: 0, dy_l: 0, sx_r: 1, sx_l: 1, sy: 1, lid_dy: 0, ap_sy: 1, brow_dy: 0, hy: 0, hp: 0 };
+  }
+  const ux = tnx / mag, uy = tny / mag;
+  const er = lk.env.r, el = lk.env.l;
+  const rr = evalEnvRadiusJS(er, ux, uy);
+  const rl = evalEnvRadiusJS(el, ux, uy);
+  const rc = Math.min(rr, rl);
+  const rur = Math.min(rr, rc * (ux < 0 ? 1.12 : 1.04)) * mag;
+  const rul = Math.min(rl, rc * (ux > 0 ? 1.12 : 1.04)) * mag;
+  let dx_r = ux * rur, dy_r = uy * rur;
+  let dx_l = ux * rul, dy_l = uy * rul;
+  const hw = Math.max(0.0, 1.0 - Math.abs(uy) * 1.4);
+  dy_r += hw * evalCurveYJS(er, dx_r);
+  dy_l += hw * evalCurveYJS(el, dx_l);
+  const mr = Math.hypot(dx_r, dy_r);
+  if (mr > 1e-4) {
+    const lr = evalEnvRadiusJS(er, dx_r / mr, dy_r / mr);
+    if (mr > lr) { dx_r *= lr / mr; dy_r *= lr / mr; }
+  }
+  const ml = Math.hypot(dx_l, dy_l);
+  if (ml > 1e-4) {
+    const ll = evalEnvRadiusJS(el, dx_l / ml, dy_l / ml);
+    if (ml > ll) { dx_l *= ll / ml; dy_l *= ll / ml; }
+  }
+  const dym = (dy_r + dy_l) * 0.5;
+  const ewh = Math.max(12.0, lk.ew_h_vis || 18.0);
+  const lid_dy = dym >= 0 ? Math.min(2.2, dym * 0.42 + Math.max(0, tny) * 0.45) : Math.max(-0.9, dym * 0.16);
+  const brow_dy = dym >= 0 ? Math.min(2.0, dym * 0.34 + Math.max(0, tny) * 0.55) : Math.max(-1.1, dym * 0.18 + tny * 0.35);
+  const ap_sy = Math.max(0.90, Math.min(1.22, (ewh + lid_dy) / ewh));
+  const sx_r = 1.0 - Math.min(0.11, Math.abs(dx_r) * 0.011);
+  const sx_l = 1.0 - Math.min(0.11, Math.abs(dx_l) * 0.011);
+  const sy = 1.0 - Math.min(0.08, Math.abs(dym) * 0.010);
+  const hr = lk.head_ratio || 0.34;
+  return { dx_r, dy_r, dx_l, dy_l, sx_r, sx_l, sy, lid_dy, ap_sy, brow_dy, hy: tnx * hr, hp: tny * hr };
+}
+
+function setupLookAtOverlay() {
+  const wrap = document.querySelector(".player-wrap");
+  if (!wrap || document.getElementById("lookat-layer")) return;
+
+  const toolbar = document.querySelector(".view-modes");
+  if (toolbar && !document.getElementById("lookat-toggle")) {
+    const btn = document.createElement("button");
+    btn.id = "lookat-toggle";
+    btn.className = "mode-btn lookat-btn active";
+    btn.textContent = "시선 추적 ON";
+    btn.onclick = () => {
+      lookAtOn = !lookAtOn;
+      btn.classList.toggle("active", lookAtOn);
+      btn.textContent = lookAtOn ? "시선 추적 ON" : "시선 추적 OFF";
+      const layer = document.getElementById("lookat-layer");
+      const hud = document.getElementById("lookat-hud");
+      if (layer) layer.classList.toggle("interactive", lookAtOn && curMode !== "gif");
+      if (hud) hud.hidden = !(lookAtOn && curMode !== "gif");
+      if (!lookAtOn) { lookGoal.nx = 0; lookGoal.ny = 0; }
+    };
+    toolbar.appendChild(btn);
+  }
+
+  const layer = document.createElement("div");
+  layer.id = "lookat-layer";
+  layer.className = "lookat-layer interactive";
+  const ret = document.createElement("div");
+  ret.id = "lookat-reticle";
+  ret.className = "lookat-reticle";
+  ret.style.opacity = "0";
+  layer.appendChild(ret);
+
+  const hud = document.createElement("div");
+  hud.id = "lookat-hud";
+  hud.className = "lookat-hud";
+  hud.textContent = "터치/드래그해 시선 목표물을 움직여 보세요";
+
+  wrap.appendChild(layer);
+  wrap.appendChild(hud);
+
+  const updateTargetFromEvent = (ev) => {
+    const c = DATA.characters.find(x => x.slug === curSlug);
+    if (!c || !lookAtOn || curMode === "gif") return;
+    const rect = layer.getBoundingClientRect();
+    const px = ev.clientX - rect.left;
+    const py = ev.clientY - rect.top;
+    const eyeNorm = (curMode === "full" && c.lookat && c.lookat.eye_norm_full)
+      ? c.lookat.eye_norm_full
+      : ((c.lookat && c.lookat.eye_norm_face) || [0.5, 0.45]);
+    const ex = rect.width * eyeNorm[0];
+    const ey = rect.height * eyeNorm[1];
+    const radius = Math.max(40, Math.min(rect.width, rect.height) * (curMode === "full" ? 0.36 : 0.44));
+    let nx = (px - ex) / radius;
+    let ny = -(py - ey) / radius;
+    const m = Math.hypot(nx, ny);
+    if (m > 1.0) { nx /= m; ny /= m; }
+    lookGoal.nx = nx;
+    lookGoal.ny = ny;
+    ret.style.left = px + "px";
+    ret.style.top = py + "px";
+    ret.style.opacity = "1";
+  };
+
+  layer.addEventListener("pointerdown", (e) => {
+    lookActivePointer = true;
+    layer.setPointerCapture && layer.setPointerCapture(e.pointerId);
+    updateTargetFromEvent(e);
+  });
+  layer.addEventListener("pointermove", (e) => {
+    if (lookActivePointer || e.pointerType === "mouse") updateTargetFromEvent(e);
+  });
+  layer.addEventListener("pointerup", () => { lookActivePointer = false; });
+  layer.addEventListener("dblclick", () => {
+    lookGoal.nx = 0; lookGoal.ny = 0;
+    ret.style.opacity = "0";
+  });
+}
+
+// loadLiveCharacter를 확장해 SpinePlayer의 updateWorldTransform 훅에 Look-At 통합
+const _origLoadLive = loadLiveCharacter;
+loadLiveCharacter = function(slug, animName, mode) {
+  setupLookAtOverlay();
+  const c = DATA.characters.find(x => x.slug === slug);
+  const layer = document.getElementById("lookat-layer");
+  const hud = document.getElementById("lookat-hud");
+  if (layer) layer.classList.toggle("interactive", lookAtOn && mode !== "gif");
+  if (hud) hud.hidden = !(lookAtOn && mode !== "gif");
+
+  document.getElementById("live-char-title").textContent = `${c.ko} (${c.slug})`;
+  document.getElementById("live-char-sub").textContent = `${c.desc} · ${c.bones}본 / ${c.slots}슬롯 · ${c.face_gain}`;
+  const wrap = document.querySelector(".player-wrap");
+  wrap.classList.toggle("full-mode", mode === "full");
+  const mount = document.getElementById("spine-mount");
+  const gif = document.getElementById("gif-mount");
+  const loading = document.getElementById("player-loading");
+
+  if (mode === "gif") {
+    disposePlayer();
+    mount.hidden = true; gif.hidden = false; gif.src = c.gif; loading.hidden = true;
+    return;
+  }
+  gif.hidden = true; mount.hidden = false; loading.hidden = false; loading.textContent = "WebGL 로딩 중...";
+  disposePlayer();
+  const playerBox = document.createElement("div");
+  playerBox.style.width = "100%"; playerBox.style.height = "100%";
+  mount.appendChild(playerBox);
+  const fallbackToGif = () => { disposePlayer(); mount.hidden = true; gif.hidden = false; gif.src = c.gif; loading.hidden = true; };
+  const vp = mode === "face"
+    ? { ...c.vp_face, padLeft: "0%", padRight: "0%", padTop: "0%", padBottom: "0%", transitionTime: 0 }
+    : { ...c.vp_full, padLeft: "2%", padRight: "2%", padTop: "2%", padBottom: "2%", transitionTime: 0 };
+
+  try {
+    spinePlayer = new spine.SpinePlayer(playerBox, {
+      skeleton: `${c.base}/${slug}.json`,
+      atlas: `${c.base}/${slug}.atlas`,
+      animation: animName,
+      alpha: false,
+      backgroundColor: "#faf9f4",
+      showControls: false,
+      showLoading: false,
+      viewport: vp,
+      updateWorldTransform: (player, dt) => {
+        const allowTrack = lookAtOn && (curAnim === "idle" || curAnim === "talk" || curAnim.startsWith("expr_"));
+        const tnx = allowTrack ? lookGoal.nx : 0;
+        const tny = allowTrack ? lookGoal.ny : 0;
+        const alpha = Math.min(1.0, (dt || 0.016) * 14.0);
+        lookCur.nx += (tnx - lookCur.nx) * alpha;
+        lookCur.ny += (tny - lookCur.ny) * alpha;
+
+        if (allowTrack && Math.hypot(lookCur.nx, lookCur.ny) > 0.002 && c.lookat) {
+          const sol = solveBinocularLookatJS(lookCur.nx, lookCur.ny, c.lookat);
+          if (sol) {
+            const sk = player.skeleton;
+            const b = (nm) => sk.findBone(nm);
+            const hy = sol.hy, hp = sol.hp;
+            const addXY = (nm, dx, dy) => {
+              const bn = b(nm);
+              if (bn && bn.pose) { bn.pose.x += dx; bn.pose.y += dy; }
+            };
+            const setB = (nm, fn) => { const bn = b(nm); if (bn && bn.pose) fn(bn.pose, (bn.data && bn.data.setupPose) || bn.pose); };
+
+            addXY("head", 0, hp * 3.8);
+            setB("head", (p) => { p.rotation += -hy * 2.2; p.scaleX *= (1 - Math.abs(hy) * 0.022); p.scaleY *= (1 - Math.abs(hp) * 0.04); });
+            addXY("eyes_25d", hy * 6.0, hp * 4.2);
+            setB("eyes_25d", (p) => { p.scaleX *= (1 - Math.abs(hy) * 0.06); p.scaleY *= (1 - Math.abs(hp) * 0.05); });
+            addXY("nose_25d", hy * 11.5, hp * 8.0);
+            addXY("mouth_25d", hy * 8.5, hp * 6.0);
+            addXY("jaw", hy * 2.8, hp * 2.0);
+            addXY("ears_r", -hy * 2.5, -hp * 4.2);
+            addXY("ears_l", -hy * 2.5, -hp * 4.2);
+            addXY("front_hair_0", hy * 8.0, hp * 7.8);
+            addXY("headwear_25d", hy * 8.8, hp * 8.5);
+            addXY("back_hair_0", -hy * 6.8, -hp * 5.8);
+
+            // 눈 뼈대는 애니메이션 기본 미세 훑기 대신 타깃 추적량으로 선명히 고정 (Spine 4.3 pose API)
+            setB("eye_gaze", (p, sp) => { p.x = sp.x; p.y = sp.y; });
+            setB("eye_gaze_r", (p, sp) => { p.x = sp.x + sol.dx_r; p.y = sp.y + sol.dy_r; p.scaleX = sol.sx_r; p.scaleY = sol.sy; });
+            setB("eye_gaze_l", (p, sp) => { p.x = sp.x + sol.dx_l; p.y = sp.y + sol.dy_l; p.scaleX = sol.sx_l; p.scaleY = sol.sy; });
+            setB("lid_follow", (p, sp) => { p.y = sp.y + sol.lid_dy; });
+            setB("eye_aperture", (p) => { p.scaleY = sol.ap_sy; });
+            setB("brow_follow", (p, sp) => { p.y = sp.y + sol.brow_dy; });
+
+            if (hud) {
+              hud.textContent = `Look-At(${lookCur.nx.toFixed(2)}, ${lookCur.ny.toFixed(2)}) · R(${sol.dx_r.toFixed(1)},${sol.dy_r.toFixed(1)}) L(${sol.dx_l.toFixed(1)},${sol.dy_l.toFixed(1)}) · 안검 ${sol.lid_dy >= 0 ? "+" : ""}${sol.lid_dy.toFixed(1)}px`;
+            }
+          }
+        } else if (hud && lookAtOn && mode !== "gif") {
+          hud.textContent = (curAnim === "idle" || curAnim === "talk" || curAnim.startsWith("expr_"))
+            ? "터치/드래그해 시선 목표물을 움직여 보세요 (더블클릭 초기화)"
+            : `프리셋 [${curAnim}] 재생 중 — 시선 추적하려면 대기(idle) 선택`;
+        }
+        player.skeleton.updateWorldTransform(2);
+      },
+      success: () => { loading.hidden = true; },
+      error: () => { fallbackToGif(); }
+    });
+  } catch (err) {
+    fallbackToGif();
+  }
+};
+
 init();
