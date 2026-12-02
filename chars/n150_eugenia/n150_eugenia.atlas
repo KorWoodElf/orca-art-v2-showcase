@@ -69,7 +69,7 @@ eyewhite-r
 eyebrow-r
   bounds: 624,4003,162,69
 eyelid_rim-l
-  bounds: 2085,1170,162,60
+  bounds: 2085,1170,159,60
 mouth
   bounds: 996,3856,174,51
 eyelid_rim-r

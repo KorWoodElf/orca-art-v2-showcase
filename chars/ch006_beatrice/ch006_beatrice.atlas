@@ -69,9 +69,9 @@ eyewhite-r
 eyebrow-r
   bounds: 922,3964,138,69
 eyelid_rim-l
-  bounds: 2181,4036,162,57
+  bounds: 2181,4036,159,57
 eyelid_rim-r
-  bounds: 2346,4036,153,57
+  bounds: 2343,4036,150,57
 expr/o_sweat
   bounds: 1084,3051,66,102
 facial_marks

@@ -73,9 +73,9 @@ eyebrow-l
 eyelid_rim-l
   bounds: 184,4005,162,66
 eyelid_rim-r
-  bounds: 349,4005,147,66
+  bounds: 792,1390,144,66
 eyebrow-r
-  bounds: 792,1390,132,66
+  bounds: 349,4005,132,66
 expr/o_sweat
   bounds: 1882,520,63,96
 nose
