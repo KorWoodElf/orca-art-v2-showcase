@@ -5,109 +5,102 @@ filter: MipMapLinearLinear,Linear
 pma: true
 repeat: none
 topwear
-  bounds: 4,4,1086,2798
+  bounds: 1,1,1086,2798
 legwear
-  bounds: 1094,4,804,2220
-handwear-l
-  bounds: 1902,4,366,1504
-handwear-r
-  bounds: 2272,4,350,1410
+  bounds: 1090,1,804,2220
 bottomwear
-  bounds: 2626,4,804,1292
+  bounds: 1,2802,804,1292
 front_hair
-  bounds: 4,2806,747,963
+  bounds: 808,2802,747,963
+handwear-l
+  bounds: 1558,2224,366,1504
+handwear-r
+  bounds: 1897,1,350,1410
 back_hair
-  bounds: 755,2806,678,720
-footwear
-  bounds: 1437,2806,332,708
+  bounds: 1897,1414,678,720
 face
-  bounds: 1773,2806,528,651
+  bounds: 2250,1,528,651
+footwear
+  bounds: 2250,655,332,708
 neck
-  bounds: 2305,2806,294,312
-expr/lid_closed
-  bounds: 2603,2806,558,213
-expr/brow_happy
-  bounds: 3165,2806,558,213
-expr/brow_lash_happy
-  bounds: 4,3773,558,213
-expr/brow_shout
-  bounds: 566,3773,558,213
-expr/brow_lash_shout
-  bounds: 1128,3773,558,213
-expr/brow_pain
-  bounds: 1690,3773,558,213
-expr/brow_lash_pain
-  bounds: 2252,3773,558,213
-expr/brow_fluster
-  bounds: 2814,3773,558,213
-expr/brow_lash_fluster
-  bounds: 3376,3773,558,213
-
-atlas_2.png
-size: 2048,1024
-format: RGBA8888
-filter: MipMapLinearLinear,Linear
-pma: true
-repeat: none
-expr/brow_charm
-  bounds: 4,4,558,213
-expr/brow_lash_charm
-  bounds: 566,4,558,213
-expr/brow_sharp
-  bounds: 1128,4,558,213
-expr/brow_lash_sharp
-  bounds: 4,221,558,213
-ears-l
-  bounds: 566,221,126,186
-ears-r
-  bounds: 696,221,126,180
-expr/m_smile
-  bounds: 826,221,255,159
-expr/m_shout
-  bounds: 1085,221,255,159
-expr/m_pain
-  bounds: 1344,221,255,159
-expr/m_fluster
-  bounds: 1603,221,255,159
-expr/m_charm
-  bounds: 4,438,255,159
-expr/m_closed
-  bounds: 263,438,255,159
-expr/m_talk
-  bounds: 522,438,255,159
+  bounds: 808,3768,294,312
 earwear
-  bounds: 781,438,486,138
-mouth
-  bounds: 1271,438,186,126
-irides-l
-  bounds: 1461,438,126,126
-irides-r
-  bounds: 1591,438,126,123
-nose
-  bounds: 1721,438,48,123
+  bounds: 1105,3768,486,138
 expr/blush_happy
-  bounds: 4,601,411,111
+  bounds: 1090,2224,411,111
 expr/blush_fluster
-  bounds: 419,601,411,111
+  bounds: 1090,2338,411,111
 expr/blush_charm
-  bounds: 834,601,411,111
+  bounds: 1090,2452,411,111
 expr/o_blush
-  bounds: 1249,601,411,111
+  bounds: 1090,2566,411,111
+expr/lid_closed
+  bounds: 1090,2680,384,117
+expr/brow_lash_fluster
+  bounds: 1105,3909,390,114
+expr/brow_lash_charm
+  bounds: 1498,3909,390,114
+expr/brow_lash_happy
+  bounds: 1594,3731,387,114
+expr/brow_shout
+  bounds: 1891,3848,366,120
+expr/brow_pain
+  bounds: 1891,3971,366,120
+expr/brow_sharp
+  bounds: 2781,1,366,120
+expr/brow_fluster
+  bounds: 3150,1,360,120
+expr/brow_charm
+  bounds: 3513,1,360,120
+expr/brow_lash_pain
+  bounds: 2781,124,378,114
+expr/m_smile
+  bounds: 3162,124,243,159
+expr/m_shout
+  bounds: 2781,241,243,159
+expr/m_pain
+  bounds: 3408,124,243,159
+expr/m_fluster
+  bounds: 3654,124,243,159
+expr/m_charm
+  bounds: 3027,286,243,159
+expr/m_closed
+  bounds: 2781,403,243,159
+expr/m_talk
+  bounds: 3273,286,243,159
+expr/brow_lash_shout
+  bounds: 3519,286,378,99
+expr/brow_lash_sharp
+  bounds: 3519,388,378,99
+expr/brow_happy
+  bounds: 1897,2137,357,78
+ears-l
+  bounds: 3900,1,126,186
+mouth
+  bounds: 3900,190,186,123
+ears-r
+  bounds: 3900,316,126,180
 eyelash-l
-  bounds: 1664,601,198,108
-eyelid_rim-r
-  bounds: 1866,601,156,105
-eyelid_rim-l
-  bounds: 4,716,156,105
+  bounds: 3027,448,198,105
 eyelash-r
-  bounds: 164,716,201,102
-expr/o_sweat
-  bounds: 369,716,69,99
+  bounds: 3228,448,195,102
+irides-l
+  bounds: 3426,490,126,126
+irides-r
+  bounds: 3228,553,126,123
 eyewhite-r
-  bounds: 442,716,147,87
+  bounds: 3027,556,147,87
 eyewhite-l
-  bounds: 593,716,144,87
+  bounds: 2781,565,144,87
+eyelid_rim-l
+  bounds: 1105,4026,147,66
+eyelid_rim-r
+  bounds: 1255,4026,144,66
 eyebrow-l
-  bounds: 741,716,150,60
+  bounds: 1594,3848,150,60
 eyebrow-r
-  bounds: 895,716,141,54
+  bounds: 1747,3848,141,54
+expr/o_sweat
+  bounds: 3357,553,69,99
+nose
+  bounds: 3177,556,48,123

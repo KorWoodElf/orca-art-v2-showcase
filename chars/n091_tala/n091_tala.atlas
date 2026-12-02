@@ -5,104 +5,104 @@ filter: MipMapLinearLinear,Linear
 pma: true
 repeat: none
 legwear
-  bounds: 4,4,788,1468
-handwear-l
-  bounds: 796,4,376,1386
-back_hair
-  bounds: 1176,4,681,1335
+  bounds: 1,1,788,1468
 bottomwear
-  bounds: 1861,4,932,1192
+  bounds: 1,1472,932,1192
+back_hair
+  bounds: 1,2667,681,1335
 topwear
-  bounds: 2797,4,652,968
+  bounds: 685,2667,652,968
+handwear-l
+  bounds: 792,1,376,1386
 handwear-r
-  bounds: 4,1476,648,802
+  bounds: 936,1390,648,802
 front_hair
-  bounds: 656,1476,588,714
-face
-  bounds: 1248,1476,480,618
+  bounds: 1171,1,588,714
 footwear
-  bounds: 1732,1476,870,468
+  bounds: 936,2195,870,468
+face
+  bounds: 1171,718,480,618
 objects
-  bounds: 2606,1476,362,448
-neck
-  bounds: 2972,1476,280,334
+  bounds: 685,3638,362,448
 eyewear
-  bounds: 3256,1476,537,201
-expr/lid_closed
-  bounds: 4,2282,528,201
-expr/brow_happy
-  bounds: 536,2282,528,201
-expr/brow_lash_happy
-  bounds: 1068,2282,528,201
-expr/brow_shout
-  bounds: 1600,2282,528,201
-expr/brow_lash_shout
-  bounds: 2132,2282,528,201
-expr/brow_pain
-  bounds: 2664,2282,528,201
+  bounds: 1050,3638,537,201
+neck
+  bounds: 1587,1339,280,334
 expr/brow_lash_pain
-  bounds: 3196,2282,528,201
-expr/brow_fluster
-  bounds: 4,2487,528,201
-expr/brow_lash_fluster
-  bounds: 536,2487,528,201
-expr/brow_charm
-  bounds: 1068,2487,528,201
-expr/brow_lash_charm
-  bounds: 1600,2487,528,201
-expr/brow_sharp
-  bounds: 2132,2487,528,201
-expr/brow_lash_sharp
-  bounds: 2664,2487,528,201
-ears-r
-  bounds: 3196,2487,132,201
-ears-l
-  bounds: 3332,2487,132,192
-expr/m_smile
-  bounds: 3468,2487,252,129
-expr/m_shout
-  bounds: 3724,2487,252,129
-expr/m_pain
-  bounds: 4,2692,252,129
-expr/m_fluster
-  bounds: 260,2692,252,129
-expr/m_charm
-  bounds: 516,2692,252,129
-expr/m_closed
-  bounds: 772,2692,252,129
-expr/m_talk
-  bounds: 1028,2692,252,129
-irides-l
-  bounds: 1284,2692,120,117
-irides-r
-  bounds: 1408,2692,117,117
-nose
-  bounds: 1529,2692,54,114
-eyelash-l
-  bounds: 1587,2692,183,111
-eyelash-r
-  bounds: 1774,2692,183,108
-eyelid_rim-r
-  bounds: 1961,2692,159,108
+  bounds: 1050,3842,393,111
+expr/lid_closed
+  bounds: 1050,3956,393,105
 expr/blush_happy
-  bounds: 2124,2692,387,105
+  bounds: 1446,3842,387,105
 expr/blush_fluster
-  bounds: 2515,2692,387,105
+  bounds: 1446,3950,387,105
 expr/blush_charm
-  bounds: 2906,2692,387,105
+  bounds: 1587,1676,387,105
 expr/o_blush
-  bounds: 3297,2692,387,105
-eyelid_rim-l
-  bounds: 3688,2692,162,105
-expr/o_sweat
-  bounds: 3854,2692,63,96
-eyewhite-r
-  bounds: 3921,2692,150,93
-eyewhite-l
-  bounds: 4,2825,144,93
+  bounds: 1587,1784,387,105
+expr/brow_lash_shout
+  bounds: 1587,1892,393,99
+expr/brow_lash_sharp
+  bounds: 1587,1994,393,99
+expr/brow_lash_happy
+  bounds: 1587,2096,393,96
+expr/brow_lash_fluster
+  bounds: 1654,718,393,96
+expr/brow_lash_charm
+  bounds: 1654,817,393,96
+expr/brow_fluster
+  bounds: 1654,916,372,99
+expr/brow_shout
+  bounds: 1654,1018,372,96
+expr/brow_sharp
+  bounds: 1654,1117,372,96
+expr/brow_happy
+  bounds: 1654,1216,372,93
+expr/brow_pain
+  bounds: 1870,1312,372,93
+expr/brow_charm
+  bounds: 1870,1408,372,93
+expr/m_smile
+  bounds: 1870,1504,240,129
+expr/m_shout
+  bounds: 1977,1636,240,129
+expr/m_pain
+  bounds: 2113,1504,240,129
+expr/m_fluster
+  bounds: 2029,916,240,129
+expr/m_charm
+  bounds: 2029,1048,240,129
+expr/m_closed
+  bounds: 2029,1180,240,129
+expr/m_talk
+  bounds: 2245,1312,240,129
+ears-r
+  bounds: 1762,1,132,201
+ears-l
+  bounds: 1762,205,132,192
+eyelash-l
+  bounds: 1977,1768,183,111
+eyelash-r
+  bounds: 1762,400,183,108
 mouth
-  bounds: 152,2825,180,81
+  bounds: 1,4005,180,81
+irides-l
+  bounds: 1762,511,120,117
+eyewhite-r
+  bounds: 1885,511,150,93
+irides-r
+  bounds: 1897,1,117,117
+eyewhite-l
+  bounds: 1885,607,144,93
 eyebrow-l
-  bounds: 336,2825,180,72
+  bounds: 184,4005,180,72
+eyelid_rim-l
+  bounds: 367,4005,159,66
+eyelid_rim-r
+  bounds: 529,4005,147,66
 eyebrow-r
-  bounds: 520,2825,132,66
+  bounds: 792,1390,132,66
+expr/o_sweat
+  bounds: 2032,607,63,96
+nose
+  bounds: 2050,706,54,111

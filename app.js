@@ -271,6 +271,7 @@ function bindLightbox() {
   });
 }
 
+const DEFAULT_LOOKAT_PARAMS = {"head_ratio": 0.34, "curve_hw_slope": 1.4, "conv_inward": 1.12, "conv_outward": 1.04, "lid_up_mult": 0.42, "lid_up_bias": 0.45, "lid_up_max": 2.2, "lid_down_mult": 0.16, "lid_down_min": -0.9, "brow_up_mult": 0.34, "brow_up_bias": 0.55, "brow_up_max": 2.0, "brow_down_mult": 0.18, "brow_down_bias": 0.35, "brow_down_min": -1.1, "ap_ewh_floor": 12.0, "ap_sy_min": 0.9, "ap_sy_max": 1.22, "iris_sx_max_drop": 0.11, "iris_sx_k": 0.011, "iris_sy_max_drop": 0.08, "iris_sy_k": 0.01, "bones_25d": {"head_rot": -2.2, "head_ty": 3.8, "head_sx": 0.022, "head_sy": 0.04, "eyes_tx": 6.0, "eyes_ty": 4.2, "eyes_sx": 0.06, "eyes_sy": 0.05, "nose_tx": 11.5, "nose_ty": 8.0, "mouth_tx": 8.5, "mouth_ty": 6.0, "jaw_tx": 2.8, "jaw_ty": 2.0, "ears_tx": -2.5, "ears_ty": -4.2, "front_hair_tx": 8.0, "front_hair_ty": 7.8, "headwear_tx": 8.8, "headwear_ty": 8.5, "back_hair_tx": -6.8, "back_hair_ty": -5.8}};
 
 // V3 눈 형태(SDF) + 동공 보호 실시간 3D Look-At 컨트롤러
 let lookAtOn = true;
@@ -307,20 +308,23 @@ function evalCurveYJS(env, dx) {
 
 function solveBinocularLookatJS(tnx, tny, lk) {
   if (!lk || !lk.env || !lk.env.r || !lk.env.l) return null;
+  const rp = lk.rig_params || DEFAULT_LOOKAT_PARAMS;
+  const b25 = rp.bones_25d || DEFAULT_LOOKAT_PARAMS.bones_25d;
   const mag = Math.min(1.0, Math.hypot(tnx, tny));
   if (mag < 1e-4) {
-    return { dx_r: 0, dy_r: 0, dx_l: 0, dy_l: 0, sx_r: 1, sx_l: 1, sy: 1, lid_dy: 0, ap_sy: 1, brow_dy: 0, hy: 0, hp: 0 };
+    return { dx_r: 0, dy_r: 0, dx_l: 0, dy_l: 0, sx_r: 1, sx_l: 1, sy: 1, lid_dy: 0, ap_sy: 1, brow_dy: 0, hy: 0, hp: 0, b25 };
   }
   const ux = tnx / mag, uy = tny / mag;
   const er = lk.env.r, el = lk.env.l;
   const rr = evalEnvRadiusJS(er, ux, uy);
   const rl = evalEnvRadiusJS(el, ux, uy);
   const rc = Math.min(rr, rl);
-  const rur = Math.min(rr, rc * (ux < 0 ? 1.12 : 1.04)) * mag;
-  const rul = Math.min(rl, rc * (ux > 0 ? 1.12 : 1.04)) * mag;
+  const cin = rp.conv_inward || 1.12, cout = rp.conv_outward || 1.04;
+  const rur = Math.min(rr, rc * (ux < 0 ? cin : cout)) * mag;
+  const rul = Math.min(rl, rc * (ux > 0 ? cin : cout)) * mag;
   let dx_r = ux * rur, dy_r = uy * rur;
   let dx_l = ux * rul, dy_l = uy * rul;
-  const hw = Math.max(0.0, 1.0 - Math.abs(uy) * 1.4);
+  const hw = Math.max(0.0, 1.0 - Math.abs(uy) * (rp.curve_hw_slope || 1.4));
   dy_r += hw * evalCurveYJS(er, dx_r);
   dy_l += hw * evalCurveYJS(el, dx_l);
   const mr = Math.hypot(dx_r, dy_r);
@@ -334,15 +338,19 @@ function solveBinocularLookatJS(tnx, tny, lk) {
     if (ml > ll) { dx_l *= ll / ml; dy_l *= ll / ml; }
   }
   const dym = (dy_r + dy_l) * 0.5;
-  const ewh = Math.max(12.0, lk.ew_h_vis || 18.0);
-  const lid_dy = dym >= 0 ? Math.min(2.2, dym * 0.42 + Math.max(0, tny) * 0.45) : Math.max(-0.9, dym * 0.16);
-  const brow_dy = dym >= 0 ? Math.min(2.0, dym * 0.34 + Math.max(0, tny) * 0.55) : Math.max(-1.1, dym * 0.18 + tny * 0.35);
-  const ap_sy = Math.max(0.90, Math.min(1.22, (ewh + lid_dy) / ewh));
-  const sx_r = 1.0 - Math.min(0.11, Math.abs(dx_r) * 0.011);
-  const sx_l = 1.0 - Math.min(0.11, Math.abs(dx_l) * 0.011);
-  const sy = 1.0 - Math.min(0.08, Math.abs(dym) * 0.010);
-  const hr = lk.head_ratio || 0.34;
-  return { dx_r, dy_r, dx_l, dy_l, sx_r, sx_l, sy, lid_dy, ap_sy, brow_dy, hy: tnx * hr, hp: tny * hr };
+  const ewh = Math.max(rp.ap_ewh_floor || 12.0, lk.ew_h_vis || 18.0);
+  const lid_dy = dym >= 0
+    ? Math.min(rp.lid_up_max, dym * rp.lid_up_mult + Math.max(0, tny) * rp.lid_up_bias)
+    : Math.max(rp.lid_down_min, dym * rp.lid_down_mult);
+  const brow_dy = dym >= 0
+    ? Math.min(rp.brow_up_max, dym * rp.brow_up_mult + Math.max(0, tny) * rp.brow_up_bias)
+    : Math.max(rp.brow_down_min, dym * rp.brow_down_mult + tny * rp.brow_down_bias);
+  const ap_sy = Math.max(rp.ap_sy_min, Math.min(rp.ap_sy_max, (ewh + lid_dy) / ewh));
+  const sx_r = 1.0 - Math.min(rp.iris_sx_max_drop, Math.abs(dx_r) * rp.iris_sx_k);
+  const sx_l = 1.0 - Math.min(rp.iris_sx_max_drop, Math.abs(dx_l) * rp.iris_sx_k);
+  const sy = 1.0 - Math.min(rp.iris_sy_max_drop, Math.abs(dym) * rp.iris_sy_k);
+  const hr = rp.head_ratio || lk.head_ratio || 0.34;
+  return { dx_r, dy_r, dx_l, dy_l, sx_r, sx_l, sy, lid_dy, ap_sy, brow_dy, hy: tnx * hr, hp: tny * hr, b25 };
 }
 
 function setupLookAtOverlay() {
@@ -479,25 +487,25 @@ loadLiveCharacter = function(slug, animName, mode) {
           if (sol) {
             const sk = player.skeleton;
             const b = (nm) => sk.findBone(nm);
-            const hy = sol.hy, hp = sol.hp;
+            const hy = sol.hy, hp = sol.hp, b25 = sol.b25;
             const addXY = (nm, dx, dy) => {
               const bn = b(nm);
               if (bn && bn.pose) { bn.pose.x += dx; bn.pose.y += dy; }
             };
             const setB = (nm, fn) => { const bn = b(nm); if (bn && bn.pose) fn(bn.pose, (bn.data && bn.data.setupPose) || bn.pose); };
 
-            addXY("head", 0, hp * 3.8);
-            setB("head", (p) => { p.rotation += -hy * 2.2; p.scaleX *= (1 - Math.abs(hy) * 0.022); p.scaleY *= (1 - Math.abs(hp) * 0.04); });
-            addXY("eyes_25d", hy * 6.0, hp * 4.2);
-            setB("eyes_25d", (p) => { p.scaleX *= (1 - Math.abs(hy) * 0.06); p.scaleY *= (1 - Math.abs(hp) * 0.05); });
-            addXY("nose_25d", hy * 11.5, hp * 8.0);
-            addXY("mouth_25d", hy * 8.5, hp * 6.0);
-            addXY("jaw", hy * 2.8, hp * 2.0);
-            addXY("ears_r", -hy * 2.5, -hp * 4.2);
-            addXY("ears_l", -hy * 2.5, -hp * 4.2);
-            addXY("front_hair_0", hy * 8.0, hp * 7.8);
-            addXY("headwear_25d", hy * 8.8, hp * 8.5);
-            addXY("back_hair_0", -hy * 6.8, -hp * 5.8);
+            addXY("head", 0, hp * b25.head_ty);
+            setB("head", (p) => { p.rotation += hy * b25.head_rot; p.scaleX *= (1 - Math.abs(hy) * b25.head_sx); p.scaleY *= (1 - Math.abs(hp) * b25.head_sy); });
+            addXY("eyes_25d", hy * b25.eyes_tx, hp * b25.eyes_ty);
+            setB("eyes_25d", (p) => { p.scaleX *= (1 - Math.abs(hy) * b25.eyes_sx); p.scaleY *= (1 - Math.abs(hp) * b25.eyes_sy); });
+            addXY("nose_25d", hy * b25.nose_tx, hp * b25.nose_ty);
+            addXY("mouth_25d", hy * b25.mouth_tx, hp * b25.mouth_ty);
+            addXY("jaw", hy * b25.jaw_tx, hp * b25.jaw_ty);
+            addXY("ears_r", hy * b25.ears_tx, hp * b25.ears_ty);
+            addXY("ears_l", hy * b25.ears_tx, hp * b25.ears_ty);
+            addXY("front_hair_0", hy * b25.front_hair_tx, hp * b25.front_hair_ty);
+            addXY("headwear_25d", hy * b25.headwear_tx, hp * b25.headwear_ty);
+            addXY("back_hair_0", hy * b25.back_hair_tx, hp * b25.back_hair_ty);
 
             // 눈 뼈대는 애니메이션 기본 미세 훑기 대신 타깃 추적량으로 선명히 고정 (Spine 4.3 pose API)
             setB("eye_gaze", (p, sp) => { p.x = sp.x; p.y = sp.y; });

@@ -5,100 +5,100 @@ filter: MipMapLinearLinear,Linear
 pma: true
 repeat: none
 topwear
-  bounds: 4,4,898,1858
-back_hair
-  bounds: 906,4,462,1476
-handwear-r
-  bounds: 1372,4,364,1476
-handwear-l
-  bounds: 1740,4,340,1416
-legwear
-  bounds: 2084,4,532,1408
-objects
-  bounds: 2620,4,186,1170
+  bounds: 1,1,898,1858
 bottomwear
-  bounds: 2810,4,840,1096
-face
-  bounds: 4,1866,540,753
+  bounds: 1,1862,840,1096
+legwear
+  bounds: 844,1862,532,1408
+back_hair
+  bounds: 902,1,462,1476
+handwear-r
+  bounds: 1367,1,364,1476
 front_hair
-  bounds: 548,1866,684,750
-neck
-  bounds: 1236,1866,434,696
+  bounds: 1,3273,684,750
+handwear-l
+  bounds: 1379,1480,340,1416
 headwear
-  bounds: 1674,1866,897,516
-ears-r
-  bounds: 2575,1866,132,189
-ears-l
-  bounds: 2711,1866,138,186
-expr/lid_closed
-  bounds: 2853,1866,555,183
-expr/brow_happy
-  bounds: 3412,1866,555,183
-expr/brow_lash_happy
-  bounds: 4,2623,555,183
-expr/brow_shout
-  bounds: 563,2623,555,183
-expr/brow_lash_shout
-  bounds: 1122,2623,555,183
-expr/brow_pain
-  bounds: 1681,2623,555,183
-expr/brow_lash_pain
-  bounds: 2240,2623,555,183
-expr/brow_fluster
-  bounds: 2799,2623,555,183
-expr/brow_lash_fluster
-  bounds: 3358,2623,555,183
-expr/brow_charm
-  bounds: 4,2810,555,183
-expr/brow_lash_charm
-  bounds: 563,2810,555,183
-expr/brow_sharp
-  bounds: 1122,2810,555,183
-expr/brow_lash_sharp
-  bounds: 1681,2810,555,183
+  bounds: 688,3273,897,516
+face
+  bounds: 1588,2899,540,753
+neck
+  bounds: 1722,1480,434,696
+objects
+  bounds: 1734,1,186,1170
 expr/blush_happy
-  bounds: 2240,2810,438,150
+  bounds: 902,1480,438,150
 expr/blush_fluster
-  bounds: 2682,2810,438,150
+  bounds: 902,1633,438,150
 expr/o_blush
-  bounds: 3124,2810,438,150
-nose
-  bounds: 3566,2810,48,132
+  bounds: 688,3792,438,150
+expr/brow_lash_happy
+  bounds: 688,3945,444,78
+expr/brow_lash_charm
+  bounds: 1129,3792,435,78
+expr/brow_lash_shout
+  bounds: 1135,3873,432,78
+expr/brow_lash_fluster
+  bounds: 1567,3792,432,78
+expr/brow_lash_pain
+  bounds: 1588,3655,429,78
+expr/brow_lash_sharp
+  bounds: 1135,3954,420,78
+expr/brow_happy
+  bounds: 1558,3954,399,78
+expr/brow_shout
+  bounds: 1570,3873,399,78
+expr/brow_pain
+  bounds: 1960,3954,399,78
+expr/brow_fluster
+  bounds: 1972,3873,399,78
+expr/brow_charm
+  bounds: 2002,3736,399,78
+expr/brow_sharp
+  bounds: 2020,3655,399,78
+expr/lid_closed
+  bounds: 1,4035,435,60
+ears-l
+  bounds: 1379,2899,138,186
+ears-r
+  bounds: 2374,3817,132,189
 expr/m_smile
-  bounds: 3618,2810,195,120
+  bounds: 1379,3088,192,120
 expr/m_shout
-  bounds: 3817,2810,195,120
+  bounds: 1734,1174,192,120
 expr/m_pain
-  bounds: 4,2997,195,120
+  bounds: 1734,1297,192,120
 expr/m_fluster
-  bounds: 203,2997,195,120
+  bounds: 1,2961,192,120
 expr/m_charm
-  bounds: 402,2997,195,120
+  bounds: 1,3084,192,120
 expr/m_closed
-  bounds: 601,2997,195,120
+  bounds: 196,2961,192,120
 expr/m_talk
-  bounds: 800,2997,195,120
-irides-l
-  bounds: 999,2997,129,111
-irides-r
-  bounds: 1132,2997,129,108
-expr/o_sweat
-  bounds: 1265,2997,66,99
+  bounds: 196,3084,192,120
 eyelash-r
-  bounds: 1335,2997,201,96
-eyebrow-r
-  bounds: 1540,2997,162,87
+  bounds: 391,2961,201,96
 eyelash-l
-  bounds: 1706,2997,192,78
-eyebrow-l
-  bounds: 1902,2997,138,78
+  bounds: 2404,3736,192,78
+irides-l
+  bounds: 391,3060,129,111
+eyebrow-r
+  bounds: 391,3174,162,87
+irides-r
+  bounds: 523,3060,129,108
 eyewhite-l
-  bounds: 2044,2997,159,72
+  bounds: 902,1786,159,72
 eyewhite-r
-  bounds: 2207,2997,156,72
+  bounds: 1064,1786,156,72
+eyebrow-l
+  bounds: 2362,4009,138,78
 eyelid_rim-l
-  bounds: 2367,2997,171,57
+  bounds: 1734,1420,171,57
 eyelid_rim-r
-  bounds: 2542,2997,168,57
+  bounds: 1908,1420,168,57
+expr/o_sweat
+  bounds: 595,2961,66,99
+nose
+  bounds: 1520,2899,48,132
 mouth
-  bounds: 2714,2997,120,45
+  bounds: 1588,3736,120,45

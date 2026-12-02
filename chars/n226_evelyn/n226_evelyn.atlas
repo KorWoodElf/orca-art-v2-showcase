@@ -4,110 +4,103 @@ format: RGBA8888
 filter: MipMapLinearLinear,Linear
 pma: true
 repeat: none
-objects
-  bounds: 4,4,580,3144
 legwear
-  bounds: 588,4,788,2736
+  bounds: 1,1,788,2736
 topwear
-  bounds: 1380,4,896,2366
-handwear-l
-  bounds: 2280,4,372,1492
-back_hair
-  bounds: 2656,4,434,1204
-handwear-r
-  bounds: 3094,4,558,1110
+  bounds: 792,1,896,2366
+objects
+  bounds: 1691,1,580,3144
 front_hair
-  bounds: 4,3152,672,927
+  bounds: 1,3148,672,927
+handwear-r
+  bounds: 676,2740,558,1110
+handwear-l
+  bounds: 1237,2370,372,1492
+back_hair
+  bounds: 2274,1,434,1204
 face
-  bounds: 680,3152,504,606
+  bounds: 1612,3148,504,606
 headwear
-  bounds: 1188,3152,597,372
+  bounds: 1,2740,597,372
 neck
-  bounds: 1789,3152,286,342
-ears-l
-  bounds: 2079,3152,126,186
-ears-r
-  bounds: 2209,3152,135,183
-expr/lid_closed
-  bounds: 2348,3152,549,180
-expr/brow_happy
-  bounds: 2901,3152,549,180
-expr/brow_lash_happy
-  bounds: 3454,3152,549,180
-
-atlas_2.png
-size: 2048,1024
-format: RGBA8888
-filter: MipMapLinearLinear,Linear
-pma: true
-repeat: none
-expr/brow_shout
-  bounds: 4,4,549,180
-expr/brow_lash_shout
-  bounds: 557,4,549,180
-expr/brow_pain
-  bounds: 1110,4,549,180
-expr/brow_lash_pain
-  bounds: 4,188,549,180
-expr/brow_fluster
-  bounds: 557,188,549,180
-expr/brow_lash_fluster
-  bounds: 1110,188,549,180
-expr/brow_charm
-  bounds: 4,372,549,180
-expr/brow_lash_charm
-  bounds: 557,372,549,180
-expr/brow_sharp
-  bounds: 1110,372,549,180
-expr/brow_lash_sharp
-  bounds: 4,556,549,180
-nose
-  bounds: 557,556,48,177
-expr/m_smile
-  bounds: 609,556,198,153
-expr/m_shout
-  bounds: 811,556,198,153
-expr/m_pain
-  bounds: 1013,556,198,153
-expr/m_fluster
-  bounds: 1215,556,198,153
-expr/m_charm
-  bounds: 1417,556,198,153
-expr/m_closed
-  bounds: 1619,556,198,153
-expr/m_talk
-  bounds: 1821,556,198,153
-expr/blush_happy
-  bounds: 4,740,357,120
+  bounds: 792,2370,286,342
 expr/blush_fluster
-  bounds: 365,740,357,120
+  bounds: 676,3865,357,120
 expr/blush_charm
-  bounds: 726,740,357,120
+  bounds: 1036,3865,357,120
 expr/o_blush
-  bounds: 1087,740,357,120
-irides-r
-  bounds: 1448,740,129,114
-irides-l
-  bounds: 1581,740,129,114
-eyelash-l
-  bounds: 1714,740,192,99
-earwear
-  bounds: 1910,740,76,98
+  bounds: 1396,3865,357,120
+expr/blush_happy
+  bounds: 1756,3757,357,111
+expr/m_smile
+  bounds: 1756,3871,198,153
+expr/m_shout
+  bounds: 1957,3871,198,153
+expr/m_pain
+  bounds: 2119,3148,198,153
+expr/m_fluster
+  bounds: 2119,3304,198,153
+expr/m_charm
+  bounds: 2119,3460,198,153
+expr/m_closed
+  bounds: 2119,3616,198,153
+expr/m_talk
+  bounds: 2158,3772,198,153
+expr/brow_lash_happy
+  bounds: 676,3988,333,90
+expr/brow_lash_fluster
+  bounds: 1012,3988,333,90
+expr/brow_lash_charm
+  bounds: 1348,3988,333,90
+expr/brow_lash_shout
+  bounds: 2158,3928,330,90
+expr/brow_lash_pain
+  bounds: 2711,1,327,90
+expr/brow_lash_sharp
+  bounds: 3041,1,327,90
+expr/lid_closed
+  bounds: 3371,1,333,75
+ears-r
+  bounds: 1081,2370,135,183
+expr/brow_happy
+  bounds: 3707,1,303,81
+expr/brow_pain
+  bounds: 3371,79,303,81
+expr/brow_fluster
+  bounds: 3677,85,303,81
+expr/brow_charm
+  bounds: 2711,94,303,81
+expr/brow_shout
+  bounds: 3017,94,303,78
+expr/brow_sharp
+  bounds: 3323,163,303,78
+ears-l
+  bounds: 3017,175,126,186
 eyelash-r
-  bounds: 4,864,216,96
-eyelid_rim-l
-  bounds: 224,864,144,96
-eyelid_rim-r
-  bounds: 372,864,159,93
-expr/o_sweat
-  bounds: 535,864,66,93
+  bounds: 2711,178,216,96
+eyelash-l
+  bounds: 2711,277,192,99
+irides-r
+  bounds: 1081,2556,129,114
+irides-l
+  bounds: 3146,175,129,114
 eyewhite-r
-  bounds: 605,864,165,81
+  bounds: 3629,169,165,81
 eyewhite-l
-  bounds: 774,864,153,81
+  bounds: 3797,169,153,81
 mouth
-  bounds: 931,864,126,81
+  bounds: 3953,169,126,81
 eyebrow-l
-  bounds: 1061,864,147,66
+  bounds: 1081,2673,147,66
+eyelid_rim-l
+  bounds: 1612,3757,141,63
+nose
+  bounds: 601,2740,48,177
+earwear
+  bounds: 1612,2370,76,98
+eyelid_rim-r
+  bounds: 1684,4027,114,60
+expr/o_sweat
+  bounds: 601,2920,66,93
 eyebrow-r
-  bounds: 1212,864,111,51
+  bounds: 2906,277,111,51
